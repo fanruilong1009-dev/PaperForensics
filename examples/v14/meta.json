@@ -1,0 +1,48 @@
+[
+  {
+    "input": {
+      "doi": "10.1021/am300292v",
+      "location": "public example",
+      "title": ""
+    },
+    "time": "2026-12-28T12:52:55.929040+00:00",
+    "source": "https://api.crossref.org/works/10.1021/am300292v",
+    "title": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation",
+    "updates": [
+      {
+        "DOI": "10.1021/acsami.9b11759",
+        "type": "retraction",
+        "label": "Retraction",
+        "source": "retraction-watch",
+        "updated": {
+          "date-parts": [
+            [
+              2019,
+              7,
+              26
+            ]
+          ],
+          "date-time": "2019-07-26T00:00:00Z",
+          "timestamp": 1564099200000
+        },
+        "record-id": "20946"
+      }
+    ],
+    "notice_for": [],
+    "status": "有更新，核对通知"
+  },
+  {
+    "input": {
+      "doi": "10.1371/journal.pone.0141106",
+      "location": "public example",
+      "title": "Common Visual Preference for Curved Contours in Humans and Great Apes"
+    },
+    "time": "2026-12-28T12:53:02.346007+00:00",
+    "source": "https://api.crossref.org/works/10.1371/journal.pone.0141106",
+    "title": "Common Visual Preference for Curved Contours in Humans and Great Apes",
+    "updates": [],
+    "notice_for": [],
+    "status": "未见更新记录，仍需核实",
+    "title_similarity": 1.0
+  }
+]

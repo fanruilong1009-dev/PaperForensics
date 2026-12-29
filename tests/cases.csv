@@ -1,0 +1,23 @@
+id,kind,value,df,df2,op,p,expected
+BioFors Fig3a,image,im-041.png,im-042.png,,,,待核
+BioFors Fig3b,image,im-045.png,im-046.png,,,,待核
+cross,image,im-041.png,im-046.png,,,,未达阈值
+PLOS 0307739 p10,t,2.019,19,,=,.058,相容
+PLOS 0141106 RT1,t,.21,19,,=,.839,相容
+PLOS 0141106 RT2,t,.173,26,,=,.864,相容
+PLOS 0141106 RT3,t,1.19,26,,=,.244,相容
+PLOS 0141106 RT4,t,.93,26,,=,.36,相容
+synthetic1,t,2.10,18,,=,.001,冲突
+synthetic2,F,5.00,2,20,<,.05,相容
+synthetic3,chi2,3.841,1,,=,.050,相容
+synthetic4,z,-1.960,,,=,.001,冲突
+synthetic5,r,.500,18,,<,.05,相容
+synthetic6,GRIM,1.23,3,,,,冲突
+synthetic7,GRIM,1.33,3,,,,相容
+BioFors Fig1 top,image,im-000.png,im-002.png,,,,待核
+BioFors Fig1 bottom,image,im-004.png,im-006.png,,,,待核
+cross2,image,im-008.png,im-014.png,,,,未达阈值
+cross3,image,im-000.png,im-041.png,,,,未达阈值
+cross4,image,im-009.png,im-013.png,,,,未达阈值
+strip control,image,im-004.png,im-019.png,,,,未达阈值
+blue control,image,im-045.png,im-013.png,,,,未达阈值

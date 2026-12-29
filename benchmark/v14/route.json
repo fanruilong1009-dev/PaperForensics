@@ -1,0 +1,8428 @@
+[
+  {
+    "file": "1709.05590.pdf",
+    "arxiv": "1709.05590",
+    "sha256": "81b1ee36910169d938cb8b7dc99461434c64453227cb65b83d647ed313fefdaf",
+    "pages": 13,
+    "fields": [
+      {
+        "field": "通信电子",
+        "check": "核对带宽、采样率、单位、仪器网格和公共信号源。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 113,
+        "pages": [
+          3
+        ],
+        "size": [
+          916,
+          479
+        ],
+        "sha256": "54a8b207845bfe9c86633fe4eb3155845b8c1d20812f38ddee0049579ada5069",
+        "state": "仅 V13",
+        "route": {
+          "types": [
+            "示意图"
+          ],
+          "checks": [
+            "核对图例、重复符号和模板。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.55,
+          "axis": [
+            0.837,
+            0.476
+          ]
+        },
+        "v12": "no_candidate",
+        "v13": "candidate",
+        "pairs": 0,
+        "covered": 0,
+        "groups": 3,
+        "secondary": 7,
+        "method": null,
+        "locations": [
+          {
+            "method": "window",
+            "vote": 0.8065,
+            "mirror": true,
+            "working_size": [
+              800,
+              418
+            ],
+            "centers": [
+              [
+                222,
+                411
+              ],
+              [
+                288,
+                411
+              ]
+            ],
+            "radius": 7,
+            "pixels": 11068
+          },
+          {
+            "method": "window",
+            "vote": 0.7803,
+            "mirror": true,
+            "working_size": [
+              800,
+              418
+            ],
+            "centers": [
+              [
+                106,
+                69
+              ],
+              [
+                47,
+                69
+              ]
+            ],
+            "radius": 7,
+            "pixels": 2622
+          },
+          {
+            "method": "window",
+            "vote": 0.7687,
+            "mirror": false,
+            "working_size": [
+              800,
+              418
+            ],
+            "centers": [
+              [
+                415,
+                110
+              ],
+              [
+                415,
+                94
+              ]
+            ],
+            "radius": 7,
+            "pixels": 3204
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.4889,
+            "mirror": false,
+            "working_size": [
+              916,
+              479
+            ],
+            "centers": [
+              [
+                602,
+                238
+              ],
+              [
+                795,
+                238
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4482,
+            "mirror": true,
+            "working_size": [
+              916,
+              479
+            ],
+            "centers": [
+              [
+                79,
+                67
+              ],
+              [
+                96,
+                67
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3591,
+            "mirror": true,
+            "working_size": [
+              916,
+              479
+            ],
+            "centers": [
+              [
+                131,
+                451
+              ],
+              [
+                370,
+                451
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.386,
+            "mirror": true,
+            "working_size": [
+              800,
+              418
+            ],
+            "centers": [
+              [
+                470,
+                248
+              ],
+              [
+                488,
+                248
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5911,
+            "mirror": true,
+            "working_size": [
+              800,
+              418
+            ],
+            "centers": [
+              [
+                69,
+                59
+              ],
+              [
+                54,
+                59
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2672,
+            "mirror": true,
+            "working_size": [
+              800,
+              418
+            ],
+            "centers": [
+              [
+                287,
+                275
+              ],
+              [
+                222,
+                367
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.08,
+            "mirror": true,
+            "working_size": [
+              800,
+              418
+            ],
+            "centers": [
+              [
+                222,
+                377
+              ],
+              [
+                287,
+                277
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 117,
+        "pages": [
+          3
+        ],
+        "size": [
+          933,
+          441
+        ],
+        "sha256": "c568247968f8255e47b8e01c2f508a9ffed2f5d4270f16e393a89b359b7bcd6f",
+        "state": "未提示",
+        "route": {
+          "types": [
+            "示意图"
+          ],
+          "checks": [
+            "核对图例、重复符号和模板。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.0,
+          "axis": [
+            0.285,
+            0.15
+          ]
+        },
+        "v12": "no_candidate",
+        "v13": "no_candidate",
+        "pairs": 0,
+        "covered": 0,
+        "groups": 0,
+        "secondary": 0,
+        "method": null,
+        "locations": [],
+        "deferred": []
+      },
+      {
+        "xref": 121,
+        "pages": [
+          3
+        ],
+        "size": [
+          645,
+          509
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 256,
+        "pages": [
+          9
+        ],
+        "size": [
+          786,
+          361
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 260,
+        "pages": [
+          9
+        ],
+        "size": [
+          780,
+          362
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 264,
+        "pages": [
+          9
+        ],
+        "size": [
+          822,
+          383
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 268,
+        "pages": [
+          9
+        ],
+        "size": [
+          811,
+          369
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 272,
+        "pages": [
+          9
+        ],
+        "size": [
+          246,
+          185
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 293,
+        "pages": [
+          10
+        ],
+        "size": [
+          843,
+          554
+        ],
+        "state": "超过上限"
+      }
+    ]
+  },
+  {
+    "file": "2004.11561.pdf",
+    "arxiv": "2004.11561",
+    "sha256": "0b802b848872fa75cedf2774bf9e1469eff46b408f0d5c1e25e64d786eb320bf",
+    "pages": 5,
+    "fields": [
+      {
+        "field": "通信电子",
+        "check": "核对带宽、采样率、单位、仪器网格和公共信号源。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 56,
+        "pages": [
+          2
+        ],
+        "size": [
+          1296,
+          533
+        ],
+        "sha256": "b9158f5a5150cb7d6e3b0b67148fbc76a9419b299b9d29f45049e861959401c8",
+        "state": "位置需核",
+        "route": {
+          "types": [
+            "示意图"
+          ],
+          "checks": [
+            "核对图例、重复符号和模板。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.771,
+          "axis": [
+            0.983,
+            0.704
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 29,
+        "covered": 13,
+        "groups": 1,
+        "secondary": 37,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 29,
+            "box": [
+              655,
+              225,
+              101,
+              184
+            ],
+            "pixels": 9696
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.3554,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                735,
+                29
+              ],
+              [
+                773,
+                29
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5019,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                150,
+                131
+              ],
+              [
+                206,
+                99
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3901,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                471,
+                505
+              ],
+              [
+                1087,
+                505
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.364,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                584,
+                505
+              ],
+              [
+                638,
+                505
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3388,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                45,
+                505
+              ],
+              [
+                671,
+                505
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3144,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                676,
+                505
+              ],
+              [
+                702,
+                505
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4173,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                66,
+                38
+              ],
+              [
+                73,
+                176
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4184,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                437,
+                33
+              ],
+              [
+                1106,
+                31
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3831,
+            "mirror": false,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                65,
+                180
+              ],
+              [
+                209,
+                97
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3811,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                735,
+                29
+              ],
+              [
+                773,
+                29
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4191,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                698,
+                29
+              ],
+              [
+                841,
+                29
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.371,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                1078,
+                31
+              ],
+              [
+                773,
+                28
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3588,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                1042,
+                31
+              ],
+              [
+                697,
+                28
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3315,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                1042,
+                31
+              ],
+              [
+                843,
+                28
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5026,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                822,
+                176
+              ],
+              [
+                681,
+                176
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4965,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                667,
+                176
+              ],
+              [
+                709,
+                176
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4858,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                822,
+                176
+              ],
+              [
+                709,
+                176
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4899,
+            "mirror": true,
+            "working_size": [
+              1296,
+              533
+            ],
+            "centers": [
+              [
+                688,
+                176
+              ],
+              [
+                674,
+                176
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4149,
+            "mirror": false,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                229,
+                20
+              ],
+              [
+                478,
+                17
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3857,
+            "mirror": false,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                288,
+                311
+              ],
+              [
+                668,
+                311
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4996,
+            "mirror": false,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                45,
+                109
+              ],
+              [
+                142,
+                53
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2976,
+            "mirror": false,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                779,
+                186
+              ],
+              [
+                779,
+                126
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5954,
+            "mirror": false,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                412,
+                108
+              ],
+              [
+                438,
+                108
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.593,
+            "mirror": false,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                338,
+                153
+              ],
+              [
+                338,
+                248
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4249,
+            "mirror": false,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                30,
+                311
+              ],
+              [
+                415,
+                311
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6036,
+            "mirror": false,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                50,
+                291
+              ],
+              [
+                50,
+                191
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3225,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                477,
+                18
+              ],
+              [
+                230,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4132,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                477,
+                18
+              ],
+              [
+                228,
+                21
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4149,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                229,
+                20
+              ],
+              [
+                476,
+                17
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2758,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                137,
+                311
+              ],
+              [
+                658,
+                311
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6179,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                137,
+                311
+              ],
+              [
+                656,
+                311
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6414,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                473,
+                108
+              ],
+              [
+                376,
+                108
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6412,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                390,
+                108
+              ],
+              [
+                433,
+                108
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5987,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                503,
+                108
+              ],
+              [
+                433,
+                108
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5881,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                451,
+                108
+              ],
+              [
+                424,
+                108
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5035,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                87,
+                311
+              ],
+              [
+                64,
+                311
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.561,
+            "mirror": true,
+            "working_size": [
+              800,
+              329
+            ],
+            "centers": [
+              [
+                473,
+                108
+              ],
+              [
+                428,
+                108
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 54,
+        "pages": [
+          2
+        ],
+        "size": [
+          1216,
+          348
+        ],
+        "sha256": "a31ad2057d8172c7e61f049278009a36a25ff6843de89100704fb0f0092242e9",
+        "state": "未提示",
+        "route": {
+          "types": [
+            "示意图"
+          ],
+          "checks": [
+            "核对图例、重复符号和模板。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.068,
+          "axis": [
+            0.317,
+            0.575
+          ]
+        },
+        "v12": "no_candidate",
+        "v13": "no_candidate",
+        "pairs": 0,
+        "covered": 0,
+        "groups": 0,
+        "secondary": 0,
+        "method": null,
+        "locations": [],
+        "deferred": []
+      }
+    ]
+  },
+  {
+    "file": "1910.08632.pdf",
+    "arxiv": "1910.08632",
+    "sha256": "5f06d0dfe2ab52361465649c3a308182dc28d9c627ba6bd6d82aba6af75f7293",
+    "pages": 4,
+    "fields": [
+      {
+        "field": "通信电子",
+        "check": "核对带宽、采样率、单位、仪器网格和公共信号源。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 93,
+        "pages": [
+          1
+        ],
+        "size": [
+          207,
+          311
+        ],
+        "sha256": "84f1b4e40fe069fd8c9206bb79830068d7ca434a7b55939ca839ad6fcf783e9f",
+        "state": "仅 V12",
+        "route": {
+          "types": [
+            "示意图"
+          ],
+          "checks": [
+            "核对图例、重复符号和模板。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.961,
+          "axis": [
+            0.995,
+            0.994
+          ]
+        },
+        "v12": "candidate",
+        "v13": "insufficient",
+        "pairs": 16,
+        "covered": 0,
+        "groups": 0,
+        "secondary": 4,
+        "method": "local",
+        "locations": [],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.2309,
+            "mirror": false,
+            "working_size": [
+              207,
+              311
+            ],
+            "centers": [
+              [
+                17,
+                10
+              ],
+              [
+                154,
+                10
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3801,
+            "mirror": false,
+            "working_size": [
+              207,
+              311
+            ],
+            "centers": [
+              [
+                56,
+                10
+              ],
+              [
+                192,
+                10
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5348,
+            "mirror": false,
+            "working_size": [
+              207,
+              311
+            ],
+            "centers": [
+              [
+                17,
+                10
+              ],
+              [
+                151,
+                10
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5348,
+            "mirror": false,
+            "working_size": [
+              207,
+              311
+            ],
+            "centers": [
+              [
+                56,
+                10
+              ],
+              [
+                187,
+                10
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 94,
+        "pages": [
+          1
+        ],
+        "size": [
+          52,
+          310
+        ],
+        "sha256": "4a70da2744aeef9a7bc1f861fc03e1509273c7b9bf8a6b608a115bb3735a65b4",
+        "state": "先核图表元素",
+        "route": {
+          "types": [
+            "示意图"
+          ],
+          "checks": [
+            "核对图例、重复符号和模板。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.411,
+          "axis": [
+            0.981,
+            0.994
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 16,
+        "covered": 8,
+        "groups": 1,
+        "secondary": 11,
+        "method": "local",
+        "locations": [
+          {
+            "method": "window",
+            "vote": 0.4018,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                15,
+                63
+              ],
+              [
+                15,
+                143
+              ]
+            ],
+            "radius": 7,
+            "pixels": 7178
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.5104,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                19,
+                256
+              ],
+              [
+                19,
+                101
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5004,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                35,
+                166
+              ],
+              [
+                35,
+                89
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4896,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                18,
+                89
+              ],
+              [
+                18,
+                166
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5076,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                37,
+                95
+              ],
+              [
+                37,
+                250
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4965,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                19,
+                256
+              ],
+              [
+                19,
+                103
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3758,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                38,
+                63
+              ],
+              [
+                38,
+                223
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2514,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                37,
+                95
+              ],
+              [
+                37,
+                254
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2928,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                38,
+                155
+              ],
+              [
+                38,
+                73
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2876,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                38,
+                141
+              ],
+              [
+                38,
+                67
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2818,
+            "mirror": false,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                15,
+                77
+              ],
+              [
+                15,
+                151
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5065,
+            "mirror": true,
+            "working_size": [
+              52,
+              310
+            ],
+            "centers": [
+              [
+                11,
+                55
+              ],
+              [
+                41,
+                55
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 95,
+        "pages": [
+          1
+        ],
+        "size": [
+          172,
+          206
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 96,
+        "pages": [
+          1
+        ],
+        "size": [
+          209,
+          314
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 97,
+        "pages": [
+          1
+        ],
+        "size": [
+          53,
+          313
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 98,
+        "pages": [
+          1
+        ],
+        "size": [
+          52,
+          313
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 99,
+        "pages": [
+          1
+        ],
+        "size": [
+          105,
+          313
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 100,
+        "pages": [
+          1
+        ],
+        "size": [
+          52,
+          313
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 101,
+        "pages": [
+          1
+        ],
+        "size": [
+          153,
+          47
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 102,
+        "pages": [
+          1
+        ],
+        "size": [
+          111,
+          19
+        ],
+        "state": "尺寸限制"
+      },
+      {
+        "xref": 103,
+        "pages": [
+          1
+        ],
+        "size": [
+          235,
+          102
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 104,
+        "pages": [
+          1
+        ],
+        "size": [
+          28,
+          22
+        ],
+        "state": "尺寸限制"
+      },
+      {
+        "xref": 105,
+        "pages": [
+          1
+        ],
+        "size": [
+          104,
+          310
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 106,
+        "pages": [
+          1
+        ],
+        "size": [
+          52,
+          310
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 107,
+        "pages": [
+          1
+        ],
+        "size": [
+          52,
+          310
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 108,
+        "pages": [
+          1
+        ],
+        "size": [
+          53,
+          310
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 109,
+        "pages": [
+          1
+        ],
+        "size": [
+          110,
+          19
+        ],
+        "state": "尺寸限制"
+      },
+      {
+        "xref": 110,
+        "pages": [
+          1
+        ],
+        "size": [
+          153,
+          202
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 170,
+        "pages": [
+          2
+        ],
+        "size": [
+          734,
+          301
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 182,
+        "pages": [
+          2
+        ],
+        "size": [
+          1064,
+          469
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 220,
+        "pages": [
+          2
+        ],
+        "size": [
+          2832,
+          1184
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 253,
+        "pages": [
+          3
+        ],
+        "size": [
+          54,
+          716
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 254,
+        "pages": [
+          3
+        ],
+        "size": [
+          304,
+          304
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 259,
+        "pages": [
+          3
+        ],
+        "size": [
+          54,
+          716
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 260,
+        "pages": [
+          3
+        ],
+        "size": [
+          304,
+          304
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 265,
+        "pages": [
+          3
+        ],
+        "size": [
+          54,
+          716
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 266,
+        "pages": [
+          3
+        ],
+        "size": [
+          304,
+          304
+        ],
+        "state": "超过上限"
+      }
+    ]
+  },
+  {
+    "file": "2110.03589.pdf",
+    "arxiv": "2110.03589",
+    "sha256": "94fb32797ed00cfa169168870a52a2005ad56fce3b5d3739e3ca65bad42d6ae7",
+    "pages": 44,
+    "fields": [
+      {
+        "field": "材料",
+        "check": "核对倍率、标尺、取样区域、批次及对照。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 125,
+        "pages": [
+          3
+        ],
+        "size": [
+          2292,
+          1592
+        ],
+        "sha256": "cd1356845247b743591b0078dbf64d0dd3137fb1af9ee42c0bae46e473eddf0b",
+        "state": "先核图表元素",
+        "route": {
+          "types": [
+            "示意图"
+          ],
+          "checks": [
+            "核对图例、重复符号和模板。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.655,
+          "axis": [
+            0.834,
+            0.534
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 32,
+        "covered": 32,
+        "groups": 4,
+        "secondary": 32,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 32,
+            "box": [
+              1643,
+              149,
+              152,
+              433
+            ],
+            "pixels": 109938
+          },
+          {
+            "method": "window",
+            "vote": 0.6028,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1144,
+                820
+              ],
+              [
+                918,
+                820
+              ]
+            ],
+            "radius": 16,
+            "pixels": 9363
+          },
+          {
+            "method": "window",
+            "vote": 0.6868,
+            "mirror": true,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                629,
+                183
+              ],
+              [
+                543,
+                183
+              ]
+            ],
+            "radius": 10,
+            "pixels": 52603
+          },
+          {
+            "method": "window",
+            "vote": 0.4282,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                124,
+                335
+              ],
+              [
+                150,
+                335
+              ]
+            ],
+            "radius": 7,
+            "pixels": 12264
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.6998,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1082,
+                110
+              ],
+              [
+                1082,
+                161
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.7219,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1234,
+                160
+              ],
+              [
+                1234,
+                109
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6297,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                321,
+                507
+              ],
+              [
+                389,
+                273
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5099,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                232,
+                418
+              ],
+              [
+                247,
+                633
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6709,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1115,
+                402
+              ],
+              [
+                1166,
+                402
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6062,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                320,
+                352
+              ],
+              [
+                390,
+                201
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3212,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1090,
+                160
+              ],
+              [
+                1190,
+                160
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3844,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1211,
+                72
+              ],
+              [
+                1220,
+                502
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6846,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                621,
+                702
+              ],
+              [
+                645,
+                702
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4133,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1257,
+                1042
+              ],
+              [
+                1369,
+                1042
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4382,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1144,
+                1045
+              ],
+              [
+                1369,
+                1045
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4647,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                119,
+                63
+              ],
+              [
+                797,
+                780
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4639,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                797,
+                780
+              ],
+              [
+                119,
+                63
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.418,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                225,
+                418
+              ],
+              [
+                163,
+                418
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3925,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                301,
+                1046
+              ],
+              [
+                528,
+                1046
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3573,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                918,
+                1045
+              ],
+              [
+                1370,
+                1045
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4602,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                823,
+                780
+              ],
+              [
+                797,
+                780
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3711,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1111
+            ],
+            "centers": [
+              [
+                1257,
+                1045
+              ],
+              [
+                1030,
+                1045
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.7511,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                555,
+                280
+              ],
+              [
+                606,
+                280
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.542,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                459,
+                408
+              ],
+              [
+                572,
+                408
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5368,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                545,
+                66
+              ],
+              [
+                621,
+                66
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6807,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                614,
+                118
+              ],
+              [
+                614,
+                69
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6697,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                125,
+                250
+              ],
+              [
+                159,
+                133
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6652,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                610,
+                66
+              ],
+              [
+                610,
+                115
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5538,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                545,
+                90
+              ],
+              [
+                570,
+                90
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5806,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                446,
+                342
+              ],
+              [
+                448,
+                311
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4326,
+            "mirror": false,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                610,
+                100
+              ],
+              [
+                610,
+                75
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5039,
+            "mirror": true,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                636,
+                39
+              ],
+              [
+                533,
+                39
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4383,
+            "mirror": true,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                572,
+                408
+              ],
+              [
+                458,
+                408
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5103,
+            "mirror": true,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                570,
+                251
+              ],
+              [
+                610,
+                251
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4248,
+            "mirror": true,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                606,
+                36
+              ],
+              [
+                570,
+                251
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.419,
+            "mirror": true,
+            "working_size": [
+              800,
+              556
+            ],
+            "centers": [
+              [
+                490,
+                96
+              ],
+              [
+                463,
+                96
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 231,
+        "pages": [
+          6
+        ],
+        "size": [
+          2038,
+          1510
+        ],
+        "sha256": "4d0a22c0d67e4acb1872e711a877ed5fc9af6e0d4c3c773586003000a36909b1",
+        "state": "先核图表元素",
+        "route": {
+          "types": [
+            "显微图",
+            "示意图"
+          ],
+          "checks": [
+            "排除标尺、共享对照及相邻视野重叠。",
+            "核对图例、重复符号和模板。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.521,
+          "axis": [
+            0.605,
+            0.62
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 22,
+        "covered": 18,
+        "groups": 2,
+        "secondary": 36,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 22,
+            "box": [
+              1018,
+              23,
+              762,
+              1075
+            ],
+            "pixels": 18360
+          },
+          {
+            "method": "window",
+            "vote": 0.891,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                652,
+                82
+              ],
+              [
+                1378,
+                82
+              ]
+            ],
+            "radius": 16,
+            "pixels": 27798
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.5973,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                571,
+                133
+              ],
+              [
+                791,
+                133
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.409,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                555,
+                34
+              ],
+              [
+                748,
+                34
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.501,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                842,
+                110
+              ],
+              [
+                1430,
+                110
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6078,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1431,
+                794
+              ],
+              [
+                1198,
+                794
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5143,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1198,
+                794
+              ],
+              [
+                1379,
+                794
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5191,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1147,
+                794
+              ],
+              [
+                1456,
+                794
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4709,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1482,
+                794
+              ],
+              [
+                1379,
+                794
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4883,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1328,
+                794
+              ],
+              [
+                1404,
+                794
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6168,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1540,
+                944
+              ],
+              [
+                1539,
+                1047
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6168,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1540,
+                1047
+              ],
+              [
+                1539,
+                944
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6776,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1457,
+                794
+              ],
+              [
+                1482,
+                794
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3413,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1415,
+                810
+              ],
+              [
+                1213,
+                810
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6287,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1408,
+                1174
+              ],
+              [
+                1079,
+                1174
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6069,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1486,
+                1174
+              ],
+              [
+                1027,
+                1174
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5923,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1185
+            ],
+            "centers": [
+              [
+                1157,
+                1174
+              ],
+              [
+                1182,
+                1174
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5063,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                690,
+                401
+              ],
+              [
+                729,
+                401
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4664,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                689,
+                397
+              ],
+              [
+                741,
+                397
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3912,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                599,
+                401
+              ],
+              [
+                741,
+                401
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4824,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                445,
+                444
+              ],
+              [
+                445,
+                509
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3871,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                677,
+                397
+              ],
+              [
+                741,
+                397
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5018,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                445,
+                456
+              ],
+              [
+                445,
+                508
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6275,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                274,
+                391
+              ],
+              [
+                300,
+                391
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5112,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                758,
+                456
+              ],
+              [
+                758,
+                428
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6744,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                286,
+                66
+              ],
+              [
+                396,
+                66
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5537,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                573,
+                401
+              ],
+              [
+                741,
+                401
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5364,
+            "mirror": false,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                507,
+                14
+              ],
+              [
+                613,
+                13
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5277,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                690,
+                401
+              ],
+              [
+                740,
+                401
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5096,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                689,
+                397
+              ],
+              [
+                728,
+                397
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4346,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                677,
+                397
+              ],
+              [
+                727,
+                397
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4193,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                599,
+                401
+              ],
+              [
+                715,
+                401
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.398,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                664,
+                397
+              ],
+              [
+                702,
+                397
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5713,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                28,
+                356
+              ],
+              [
+                163,
+                356
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5293,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                741,
+                397
+              ],
+              [
+                715,
+                397
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4114,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                586,
+                401
+              ],
+              [
+                689,
+                401
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3428,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                566,
+                281
+              ],
+              [
+                679,
+                281
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4746,
+            "mirror": true,
+            "working_size": [
+              800,
+              593
+            ],
+            "centers": [
+              [
+                770,
+                446
+              ],
+              [
+                769,
+                420
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 315,
+        "pages": [
+          8
+        ],
+        "size": [
+          2406,
+          1327
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 333,
+        "pages": [
+          9
+        ],
+        "size": [
+          3246,
+          1239
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 393,
+        "pages": [
+          12
+        ],
+        "size": [
+          2452,
+          808
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 415,
+        "pages": [
+          13
+        ],
+        "size": [
+          2287,
+          1343
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 439,
+        "pages": [
+          15
+        ],
+        "size": [
+          2371,
+          1079
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 447,
+        "pages": [
+          16
+        ],
+        "size": [
+          1109,
+          1109
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 496,
+        "pages": [
+          18
+        ],
+        "size": [
+          2116,
+          1371
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 514,
+        "pages": [
+          19
+        ],
+        "size": [
+          2347,
+          1335
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 768,
+        "pages": [
+          26
+        ],
+        "size": [
+          1641,
+          1209
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 805,
+        "pages": [
+          27
+        ],
+        "size": [
+          452,
+          566
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 806,
+        "pages": [
+          27
+        ],
+        "size": [
+          485,
+          438
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 807,
+        "pages": [
+          27
+        ],
+        "size": [
+          505,
+          445
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 835,
+        "pages": [
+          29
+        ],
+        "size": [
+          1459,
+          741
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 854,
+        "pages": [
+          30
+        ],
+        "size": [
+          1495,
+          732
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 881,
+        "pages": [
+          32
+        ],
+        "size": [
+          1149,
+          839
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 895,
+        "pages": [
+          33
+        ],
+        "size": [
+          1488,
+          850
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 912,
+        "pages": [
+          36
+        ],
+        "size": [
+          1413,
+          1542
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 928,
+        "pages": [
+          37
+        ],
+        "size": [
+          1871,
+          1157
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 988,
+        "pages": [
+          40
+        ],
+        "size": [
+          2141,
+          1111
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 997,
+        "pages": [
+          41
+        ],
+        "size": [
+          1255,
+          874
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 1005,
+        "pages": [
+          42
+        ],
+        "size": [
+          2363,
+          1079
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 1011,
+        "pages": [
+          43
+        ],
+        "size": [
+          1442,
+          984
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 1020,
+        "pages": [
+          44
+        ],
+        "size": [
+          1004,
+          1163
+        ],
+        "state": "超过上限"
+      }
+    ]
+  },
+  {
+    "file": "2401.02538.pdf",
+    "arxiv": "2401.02538",
+    "sha256": "d2a68daa91b99d775697b4c42b75232bf606d3fe45e553ed117f4dc947a5f221",
+    "pages": 23,
+    "fields": [
+      {
+        "field": "材料",
+        "check": "核对倍率、标尺、取样区域、批次及对照。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 34,
+        "pages": [
+          17
+        ],
+        "size": [
+          1431,
+          936
+        ],
+        "sha256": "5cd1e13f425529902f668ce0018446de76460cb6894b7b7e5dba5024531b5cfe",
+        "state": "位置重合",
+        "route": {
+          "types": [
+            "显微图"
+          ],
+          "checks": [
+            "排除标尺、共享对照及相邻视野重叠。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.007,
+          "axis": [
+            0.552,
+            0.859
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 16,
+        "covered": 12,
+        "groups": 1,
+        "secondary": 12,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 16,
+            "box": [
+              319,
+              436,
+              1080,
+              485
+            ],
+            "pixels": 34240
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.296,
+            "mirror": true,
+            "working_size": [
+              1431,
+              936
+            ],
+            "centers": [
+              [
+                589,
+                625
+              ],
+              [
+                681,
+                625
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2878,
+            "mirror": true,
+            "working_size": [
+              1431,
+              936
+            ],
+            "centers": [
+              [
+                603,
+                624
+              ],
+              [
+                681,
+                624
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3268,
+            "mirror": true,
+            "working_size": [
+              1431,
+              936
+            ],
+            "centers": [
+              [
+                589,
+                625
+              ],
+              [
+                685,
+                625
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3833,
+            "mirror": false,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                549,
+                247
+              ],
+              [
+                549,
+                78
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.7243,
+            "mirror": false,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                426,
+                437
+              ],
+              [
+                426,
+                95
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4735,
+            "mirror": false,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                145,
+                240
+              ],
+              [
+                552,
+                243
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5745,
+            "mirror": false,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                462,
+                477
+              ],
+              [
+                462,
+                304
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.622,
+            "mirror": false,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                519,
+                93
+              ],
+              [
+                519,
+                262
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3625,
+            "mirror": true,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                368,
+                349
+              ],
+              [
+                344,
+                349
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3469,
+            "mirror": true,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                357,
+                349
+              ],
+              [
+                333,
+                349
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3542,
+            "mirror": true,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                329,
+                349
+              ],
+              [
+                353,
+                349
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3312,
+            "mirror": true,
+            "working_size": [
+              800,
+              523
+            ],
+            "centers": [
+              [
+                357,
+                349
+              ],
+              [
+                328,
+                349
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 39,
+        "pages": [
+          18
+        ],
+        "size": [
+          1431,
+          1489
+        ],
+        "sha256": "efce21f3b957cc10fecc46aa5c41372c31b66ca5b44a0d7d8a70a77656027236",
+        "state": "先核图表元素",
+        "route": {
+          "types": [
+            "坐标或网格"
+          ],
+          "checks": [
+            "先排除坐标轴、网格、图例和面板边界。"
+          ],
+          "basis": "像素启发式",
+          "white": 0.012,
+          "axis": [
+            0.683,
+            0.925
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 20,
+        "covered": 15,
+        "groups": 1,
+        "secondary": 18,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 20,
+            "box": [
+              156,
+              442,
+              518,
+              964
+            ],
+            "pixels": 58989
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.533,
+            "mirror": false,
+            "working_size": [
+              1431,
+              1489
+            ],
+            "centers": [
+              [
+                170,
+                1019
+              ],
+              [
+                170,
+                299
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6418,
+            "mirror": false,
+            "working_size": [
+              1431,
+              1489
+            ],
+            "centers": [
+              [
+                154,
+                301
+              ],
+              [
+                154,
+                1021
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5489,
+            "mirror": false,
+            "working_size": [
+              1431,
+              1489
+            ],
+            "centers": [
+              [
+                480,
+                939
+              ],
+              [
+                494,
+                939
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.7559,
+            "mirror": false,
+            "working_size": [
+              1431,
+              1489
+            ],
+            "centers": [
+              [
+                335,
+                311
+              ],
+              [
+                351,
+                1367
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6259,
+            "mirror": false,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                218,
+                66
+              ],
+              [
+                218,
+                648
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5052,
+            "mirror": false,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                205,
+                474
+              ],
+              [
+                205,
+                87
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.561,
+            "mirror": false,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                217,
+                68
+              ],
+              [
+                217,
+                455
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.755,
+            "mirror": false,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                190,
+                500
+              ],
+              [
+                199,
+                680
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3215,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                733,
+                402
+              ],
+              [
+                753,
+                402
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2415,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                743,
+                402
+              ],
+              [
+                724,
+                402
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3591,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                432,
+                402
+              ],
+              [
+                467,
+                402
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2297,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                739,
+                402
+              ],
+              [
+                721,
+                402
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2435,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                463,
+                402
+              ],
+              [
+                736,
+                402
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3766,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                470,
+                202
+              ],
+              [
+                449,
+                202
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3336,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                444,
+                600
+              ],
+              [
+                440,
+                205
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2665,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                463,
+                402
+              ],
+              [
+                743,
+                402
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.361,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                450,
+                402
+              ],
+              [
+                428,
+                402
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3507,
+            "mirror": true,
+            "working_size": [
+              769,
+              800
+            ],
+            "centers": [
+              [
+                432,
+                402
+              ],
+              [
+                466,
+                402
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 43,
+        "pages": [
+          19
+        ],
+        "size": [
+          1431,
+          782
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 47,
+        "pages": [
+          20
+        ],
+        "size": [
+          1421,
+          1017
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 51,
+        "pages": [
+          21
+        ],
+        "size": [
+          1183,
+          1315
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 55,
+        "pages": [
+          22
+        ],
+        "size": [
+          1427,
+          1211
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 59,
+        "pages": [
+          23
+        ],
+        "size": [
+          1381,
+          1343
+        ],
+        "state": "超过上限"
+      }
+    ]
+  },
+  {
+    "file": "9712171.pdf",
+    "arxiv": "cond-mat/9712171",
+    "sha256": "82d1fe020a1bd968747dfe19ec51f1f0eddc40bfe0c041bffd3e677527bb211c",
+    "pages": 9,
+    "fields": [
+      {
+        "field": "通信电子",
+        "check": "核对带宽、采样率、单位、仪器网格和公共信号源。"
+      },
+      {
+        "field": "材料",
+        "check": "核对倍率、标尺、取样区域、批次及对照。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 160,
+        "pages": [
+          6
+        ],
+        "size": [
+          146,
+          137
+        ],
+        "sha256": "eae30176327843cd28b9cd58dbf1c958ad574623bad06c6647178cc5ae373ca8",
+        "state": "未提示",
+        "route": {
+          "types": [
+            "纹理图"
+          ],
+          "checks": [
+            "核对取景、标尺、底图和自然重复结构。"
+          ],
+          "basis": "像素启发式",
+          "white": 0.332,
+          "axis": [
+            0.356,
+            0.168
+          ]
+        },
+        "v12": "no_candidate",
+        "v13": "no_candidate",
+        "pairs": 0,
+        "covered": 0,
+        "groups": 0,
+        "secondary": 0,
+        "method": null,
+        "locations": [],
+        "deferred": []
+      },
+      {
+        "xref": 157,
+        "pages": [
+          6
+        ],
+        "size": [
+          146,
+          137
+        ],
+        "sha256": "94a4402b38dee01b63c459cdbe09e782c3c949c1f0de0b68c9176feffec2f1f7",
+        "state": "未提示",
+        "route": {
+          "types": [
+            "纹理图"
+          ],
+          "checks": [
+            "核对取景、标尺、底图和自然重复结构。"
+          ],
+          "basis": "像素启发式",
+          "white": 0.411,
+          "axis": [
+            0.329,
+            0.394
+          ]
+        },
+        "v12": "no_candidate",
+        "v13": "no_candidate",
+        "pairs": 0,
+        "covered": 0,
+        "groups": 0,
+        "secondary": 0,
+        "method": null,
+        "locations": [],
+        "deferred": []
+      },
+      {
+        "xref": 152,
+        "pages": [
+          6
+        ],
+        "size": [
+          146,
+          137
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 150,
+        "pages": [
+          6
+        ],
+        "size": [
+          48,
+          96
+        ],
+        "state": "超过上限"
+      }
+    ]
+  },
+  {
+    "file": "0506253.pdf",
+    "arxiv": "astro-ph/0506253",
+    "sha256": "7e8dbbdb2a5fa61456370a8e3006c36d5fe77acb917fbb6a6ab0cde56c55ce4d",
+    "pages": 12,
+    "fields": [
+      {
+        "field": "天文",
+        "check": "核对天区、滤镜、曝光及同一观测的多种处理。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 55,
+        "pages": [
+          3
+        ],
+        "size": [
+          521,
+          251
+        ],
+        "sha256": "37dabff2b53703c4e128827aff18ab9325332827da2511d759a74f7b372e0c33",
+        "state": "位置重合",
+        "route": {
+          "types": [
+            "天文图像"
+          ],
+          "checks": [
+            "比较滤镜、天区和曝光，排除同一底图。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.059,
+          "axis": [
+            0.616,
+            0.829
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 8,
+        "covered": 4,
+        "groups": 1,
+        "secondary": 0,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 8,
+            "box": [
+              66,
+              89,
+              38,
+              71
+            ],
+            "pixels": 5116
+          }
+        ],
+        "deferred": []
+      },
+      {
+        "xref": 54,
+        "pages": [
+          3
+        ],
+        "size": [
+          371,
+          353
+        ],
+        "sha256": "6198ef52558a120b0d8762c47b780dc25673f3ad5d754ee6acf8823e950c62dc",
+        "state": "未提示",
+        "route": {
+          "types": [
+            "天文图像"
+          ],
+          "checks": [
+            "比较滤镜、天区和曝光，排除同一底图。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.004,
+          "axis": [
+            0.189,
+            1.0
+          ]
+        },
+        "v12": "no_candidate",
+        "v13": "no_candidate",
+        "pairs": 0,
+        "covered": 0,
+        "groups": 0,
+        "secondary": 0,
+        "method": null,
+        "locations": [],
+        "deferred": []
+      },
+      {
+        "xref": 81,
+        "pages": [
+          6
+        ],
+        "size": [
+          373,
+          344
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 92,
+        "pages": [
+          7
+        ],
+        "size": [
+          100,
+          100
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 91,
+        "pages": [
+          7
+        ],
+        "size": [
+          100,
+          100
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 108,
+        "pages": [
+          9
+        ],
+        "size": [
+          522,
+          628
+        ],
+        "state": "超过上限"
+      }
+    ]
+  },
+  {
+    "file": "2505.21622.pdf",
+    "arxiv": "2505.21622",
+    "sha256": "246ab0de3364faed298f5316163b1a1db7020858dc3b571898985d8467ecaf6c",
+    "pages": 13,
+    "fields": [
+      {
+        "field": "天文",
+        "check": "核对天区、滤镜、曝光及同一观测的多种处理。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 682,
+        "pages": [
+          3
+        ],
+        "size": [
+          2008,
+          1808
+        ],
+        "sha256": "81c37ff5b60ea66a1d2699f9e4e6dca32e0a27f17699ad2ee23b62d879f9687d",
+        "state": "仅 V12",
+        "route": {
+          "types": [
+            "曲线图"
+          ],
+          "checks": [
+            "确认坐标和线宽，裁切绘图区后再做曲线复算。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.809,
+          "axis": [
+            0.842,
+            0.853
+          ]
+        },
+        "v12": "candidate",
+        "v13": "no_candidate",
+        "pairs": 8,
+        "covered": 0,
+        "groups": 0,
+        "secondary": 49,
+        "method": "V11",
+        "locations": [],
+        "deferred": [
+          {
+            "method": "keypoints",
+            "pairs": 8,
+            "box": [
+              1106,
+              43,
+              197,
+              1701
+            ],
+            "reason": "strip_or_label"
+          },
+          {
+            "method": "window",
+            "vote": 0.6687,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                1526,
+                340
+              ],
+              [
+                1526,
+                544
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6524,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                127,
+                942
+              ],
+              [
+                127,
+                738
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5987,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                119,
+                153
+              ],
+              [
+                119,
+                561
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5555,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                842,
+                1316
+              ],
+              [
+                1065,
+                1316
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5589,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                216,
+                1316
+              ],
+              [
+                1338,
+                1316
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5306,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                123,
+                1177
+              ],
+              [
+                123,
+                769
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.524,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                392,
+                1282
+              ],
+              [
+                1291,
+                1282
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4188,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                765,
+                1379
+              ],
+              [
+                889,
+                1379
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4165,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                615,
+                1282
+              ],
+              [
+                841,
+                1282
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.407,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                655,
+                1312
+              ],
+              [
+                1300,
+                1312
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3975,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                169,
+                767
+              ],
+              [
+                217,
+                1315
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3874,
+            "mirror": false,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                1074,
+                1312
+              ],
+              [
+                1388,
+                1191
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4634,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                1487,
+                1260
+              ],
+              [
+                364,
+                1260
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4531,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                588,
+                1260
+              ],
+              [
+                364,
+                1260
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5299,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                868,
+                1260
+              ],
+              [
+                1091,
+                1260
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4465,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                1149,
+                1260
+              ],
+              [
+                1486,
+                1260
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.568,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                1540,
+                34
+              ],
+              [
+                196,
+                34
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4864,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                1540,
+                1209
+              ],
+              [
+                196,
+                492
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4972,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                196,
+                492
+              ],
+              [
+                1540,
+                1209
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4435,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                926,
+                34
+              ],
+              [
+                1486,
+                34
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.459,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                811,
+                1260
+              ],
+              [
+                1486,
+                1260
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4382,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                250,
+                34
+              ],
+              [
+                307,
+                34
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5061,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                196,
+                288
+              ],
+              [
+                1540,
+                1209
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4382,
+            "mirror": true,
+            "working_size": [
+              1600,
+              1441
+            ],
+            "centers": [
+              [
+                757,
+                34
+              ],
+              [
+                925,
+                34
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5674,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                770,
+                424
+              ],
+              [
+                770,
+                322
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5804,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                770,
+                271
+              ],
+              [
+                770,
+                373
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5457,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                770,
+                501
+              ],
+              [
+                770,
+                195
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5612,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                770,
+                42
+              ],
+              [
+                770,
+                93
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5075,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                182,
+                17
+              ],
+              [
+                574,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4853,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                125,
+                17
+              ],
+              [
+                294,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4557,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                209,
+                17
+              ],
+              [
+                322,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4278,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                770,
+                144
+              ],
+              [
+                770,
+                220
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.7005,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                144,
+                338
+              ],
+              [
+                208,
+                182
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4528,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                66,
+                380
+              ],
+              [
+                90,
+                654
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4213,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                98,
+                93
+              ],
+              [
+                98,
+                297
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3646,
+            "mirror": false,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                770,
+                552
+              ],
+              [
+                770,
+                118
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5377,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                546,
+                17
+              ],
+              [
+                433,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5194,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                603,
+                17
+              ],
+              [
+                518,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5127,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                350,
+                17
+              ],
+              [
+                124,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5075,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                378,
+                17
+              ],
+              [
+                574,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5332,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                715,
+                630
+              ],
+              [
+                602,
+                630
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5016,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                322,
+                17
+              ],
+              [
+                434,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4418,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                265,
+                17
+              ],
+              [
+                125,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6383,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                400,
+                47
+              ],
+              [
+                621,
+                273
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6383,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                622,
+                273
+              ],
+              [
+                399,
+                47
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3446,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                490,
+                17
+              ],
+              [
+                574,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.335,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                238,
+                17
+              ],
+              [
+                125,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3252,
+            "mirror": true,
+            "working_size": [
+              800,
+              720
+            ],
+            "centers": [
+              [
+                405,
+                17
+              ],
+              [
+                349,
+                17
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 683,
+        "pages": [
+          4
+        ],
+        "size": [
+          1219,
+          1070
+        ],
+        "sha256": "3491f02d2405867711c5e6e56b9c0e9d01e2fb229f66500fd6fcdad7e90377c8",
+        "state": "先核图表元素",
+        "route": {
+          "types": [
+            "曲线图"
+          ],
+          "checks": [
+            "确认坐标和线宽，裁切绘图区后再做曲线复算。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.847,
+          "axis": [
+            0.812,
+            0.867
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 16,
+        "covered": 15,
+        "groups": 4,
+        "secondary": 38,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 16,
+            "box": [
+              113,
+              216,
+              1037,
+              561
+            ],
+            "pixels": 60375
+          },
+          {
+            "method": "window",
+            "vote": 0.9093,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                861,
+                154
+              ],
+              [
+                1073,
+                154
+              ]
+            ],
+            "radius": 16,
+            "pixels": 14672
+          },
+          {
+            "method": "window",
+            "vote": 0.6063,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                214,
+                950
+              ],
+              [
+                437,
+                950
+              ]
+            ],
+            "radius": 16,
+            "pixels": 29039
+          },
+          {
+            "method": "window",
+            "vote": 0.3155,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                657,
+                317
+              ],
+              [
+                511,
+                851
+              ]
+            ],
+            "radius": 16,
+            "pixels": 6516
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.347,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                375,
+                879
+              ],
+              [
+                509,
+                854
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6739,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                71,
+                778
+              ],
+              [
+                507,
+                985
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6576,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                76,
+                415
+              ],
+              [
+                957,
+                991
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.65,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                81,
+                597
+              ],
+              [
+                1113,
+                781
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6195,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                83,
+                228
+              ],
+              [
+                1115,
+                595
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6481,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                88,
+                784
+              ],
+              [
+                1120,
+                44
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5857,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                124,
+                41
+              ],
+              [
+                124,
+                226
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.632,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                140,
+                223
+              ],
+              [
+                140,
+                407
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3193,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                174,
+                61
+              ],
+              [
+                174,
+                98
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3101,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                215,
+                879
+              ],
+              [
+                438,
+                854
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2952,
+            "mirror": false,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                242,
+                947
+              ],
+              [
+                687,
+                947
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.696,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                211,
+                875
+              ],
+              [
+                512,
+                850
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6066,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                103,
+                225
+              ],
+              [
+                123,
+                40
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6066,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                103,
+                409
+              ],
+              [
+                123,
+                40
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6066,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                124,
+                40
+              ],
+              [
+                102,
+                225
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6177,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                124,
+                225
+              ],
+              [
+                102,
+                225
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6177,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                124,
+                409
+              ],
+              [
+                102,
+                225
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6177,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                124,
+                778
+              ],
+              [
+                102,
+                225
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6227,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                165,
+                956
+              ],
+              [
+                1093,
+                956
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4545,
+            "mirror": true,
+            "working_size": [
+              1219,
+              1070
+            ],
+            "centers": [
+              [
+                1156,
+                29
+              ],
+              [
+                102,
+                584
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.555,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                108,
+                555
+              ],
+              [
+                108,
+                240
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6004,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                718,
+                445
+              ],
+              [
+                718,
+                172
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5811,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                718,
+                203
+              ],
+              [
+                718,
+                476
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5619,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                135,
+                21
+              ],
+              [
+                515,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5689,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                108,
+                191
+              ],
+              [
+                108,
+                361
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5689,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                108,
+                482
+              ],
+              [
+                108,
+                337
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5626,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                108,
+                95
+              ],
+              [
+                108,
+                240
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5423,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                108,
+                71
+              ],
+              [
+                108,
+                579
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6004,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                718,
+                354
+              ],
+              [
+                718,
+                415
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5579,
+            "mirror": false,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                310,
+                21
+              ],
+              [
+                398,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5619,
+            "mirror": true,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                369,
+                21
+              ],
+              [
+                514,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5611,
+            "mirror": true,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                223,
+                21
+              ],
+              [
+                368,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5579,
+            "mirror": true,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                398,
+                21
+              ],
+              [
+                164,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5247,
+            "mirror": true,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                544,
+                21
+              ],
+              [
+                368,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4001,
+            "mirror": true,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                165,
+                627
+              ],
+              [
+                455,
+                627
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5303,
+            "mirror": true,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                690,
+                21
+              ],
+              [
+                573,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3417,
+            "mirror": true,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                661,
+                21
+              ],
+              [
+                572,
+                21
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5409,
+            "mirror": true,
+            "working_size": [
+              800,
+              702
+            ],
+            "centers": [
+              [
+                71,
+                381
+              ],
+              [
+                77,
+                18
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 686,
+        "pages": [
+          6
+        ],
+        "size": [
+          2359,
+          1153
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 687,
+        "pages": [
+          7
+        ],
+        "size": [
+          3321,
+          1767
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 688,
+        "pages": [
+          8
+        ],
+        "size": [
+          2970,
+          3274
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 689,
+        "pages": [
+          9
+        ],
+        "size": [
+          2970,
+          1763
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 690,
+        "pages": [
+          9
+        ],
+        "size": [
+          2969,
+          1215
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 691,
+        "pages": [
+          10
+        ],
+        "size": [
+          2987,
+          1370
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 692,
+        "pages": [
+          11
+        ],
+        "size": [
+          3543,
+          1139
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 694,
+        "pages": [
+          13
+        ],
+        "size": [
+          1706,
+          569
+        ],
+        "state": "超过上限"
+      }
+    ]
+  },
+  {
+    "file": "2609.38430.pdf",
+    "arxiv": "2609.38430",
+    "sha256": "8345c81f67c0189844df1e417d4b7afe8d9a1b9dccefb1e318767507621c2e2d",
+    "pages": 19,
+    "fields": [
+      {
+        "field": "天文",
+        "check": "核对天区、滤镜、曝光及同一观测的多种处理。"
+      }
+    ],
+    "images": [
+      {
+        "xref": 851,
+        "pages": [
+          4
+        ],
+        "size": [
+          1200,
+          1200
+        ],
+        "sha256": "ca98292ebb95d99c5f64704233331a57fe796d6d0b224c251521ecfa0cd6c1ad",
+        "state": "先核图表元素",
+        "route": {
+          "types": [
+            "曲线图",
+            "天文图像"
+          ],
+          "checks": [
+            "确认坐标和线宽，裁切绘图区后再做曲线复算。",
+            "比较滤镜、天区和曝光，排除同一底图。"
+          ],
+          "basis": "图注关键词",
+          "white": 0.911,
+          "axis": [
+            0.835,
+            0.888
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 13,
+        "covered": 13,
+        "groups": 3,
+        "secondary": 30,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 13,
+            "box": [
+              84,
+              37,
+              55,
+              16
+            ],
+            "pixels": 5424
+          },
+          {
+            "method": "window",
+            "vote": 0.8778,
+            "mirror": false,
+            "working_size": [
+              800,
+              800
+            ],
+            "centers": [
+              [
+                168,
+                277
+              ],
+              [
+                568,
+                387
+              ]
+            ],
+            "radius": 10,
+            "pixels": 1172
+          },
+          {
+            "method": "window",
+            "vote": 0.8778,
+            "mirror": true,
+            "working_size": [
+              800,
+              800
+            ],
+            "centers": [
+              [
+                620,
+                232
+              ],
+              [
+                593,
+                362
+              ]
+            ],
+            "radius": 10,
+            "pixels": 1143
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.6407,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                1032,
+                519
+              ],
+              [
+                1095,
+                551
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6494,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                80,
+                37
+              ],
+              [
+                1101,
+                1098
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6362,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                91,
+                566
+              ],
+              [
+                92,
+                325
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6737,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                256,
+                110
+              ],
+              [
+                381,
+                164
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6477,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                120,
+                815
+              ],
+              [
+                120,
+                1057
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6477,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                120,
+                695
+              ],
+              [
+                120,
+                815
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5865,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                106,
+                38
+              ],
+              [
+                123,
+                135
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6505,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                397,
+                128
+              ],
+              [
+                460,
+                191
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.65,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                286,
+                93
+              ],
+              [
+                380,
+                121
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5824,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                133,
+                150
+              ],
+              [
+                1137,
+                1114
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6331,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                255,
+                50
+              ],
+              [
+                333,
+                50
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6274,
+            "mirror": false,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                240,
+                50
+              ],
+              [
+                1059,
+                637
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6737,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                444,
+                214
+              ],
+              [
+                301,
+                161
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6737,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                381,
+                164
+              ],
+              [
+                301,
+                161
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6737,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                256,
+                110
+              ],
+              [
+                301,
+                161
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.657,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                1019,
+                508
+              ],
+              [
+                1057,
+                647
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.523,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                193,
+                146
+              ],
+              [
+                254,
+                50
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6504,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                167,
+                30
+              ],
+              [
+                1151,
+                239
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6358,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                1082,
+                540
+              ],
+              [
+                1057,
+                647
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6352,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                1067,
+                529
+              ],
+              [
+                1074,
+                636
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6505,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                413,
+                194
+              ],
+              [
+                301,
+                161
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6505,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                192,
+                197
+              ],
+              [
+                333,
+                112
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6505,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                192,
+                197
+              ],
+              [
+                412,
+                194
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6274,
+            "mirror": true,
+            "working_size": [
+              1200,
+              1200
+            ],
+            "centers": [
+              [
+                239,
+                60
+              ],
+              [
+                1094,
+                551
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6576,
+            "mirror": false,
+            "working_size": [
+              800,
+              800
+            ],
+            "centers": [
+              [
+                64,
+                216
+              ],
+              [
+                72,
+                618
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.658,
+            "mirror": false,
+            "working_size": [
+              800,
+              800
+            ],
+            "centers": [
+              [
+                72,
+                458
+              ],
+              [
+                72,
+                538
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.318,
+            "mirror": false,
+            "working_size": [
+              800,
+              800
+            ],
+            "centers": [
+              [
+                637,
+                240
+              ],
+              [
+                637,
+                690
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.658,
+            "mirror": true,
+            "working_size": [
+              800,
+              800
+            ],
+            "centers": [
+              [
+                201,
+                107
+              ],
+              [
+                170,
+                73
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.658,
+            "mirror": true,
+            "working_size": [
+              800,
+              800
+            ],
+            "centers": [
+              [
+                171,
+                73
+              ],
+              [
+                200,
+                107
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.6511,
+            "mirror": true,
+            "working_size": [
+              800,
+              800
+            ],
+            "centers": [
+              [
+                275,
+                129
+              ],
+              [
+                148,
+                103
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 836,
+        "pages": [
+          5
+        ],
+        "size": [
+          1800,
+          600
+        ],
+        "sha256": "d3775c367d82a8981707d30dd5e256084ec96ec895aa2d1ef43b69b08e0261a6",
+        "state": "先核图表元素",
+        "route": {
+          "types": [
+            "坐标或网格"
+          ],
+          "checks": [
+            "先排除坐标轴、网格、图例和面板边界。"
+          ],
+          "basis": "像素启发式",
+          "white": 0.396,
+          "axis": [
+            0.766,
+            0.793
+          ]
+        },
+        "v12": "candidate",
+        "v13": "candidate",
+        "pairs": 18,
+        "covered": 17,
+        "groups": 1,
+        "secondary": 28,
+        "method": "V11",
+        "locations": [
+          {
+            "method": "keypoints",
+            "pairs": 18,
+            "box": [
+              682,
+              61,
+              913,
+              512
+            ],
+            "pixels": 42389
+          }
+        ],
+        "deferred": [
+          {
+            "method": "window",
+            "vote": 0.4938,
+            "mirror": false,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                411,
+                90
+              ],
+              [
+                1405,
+                90
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.4215,
+            "mirror": false,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                913,
+                68
+              ],
+              [
+                1417,
+                66
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.338,
+            "mirror": false,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                412,
+                71
+              ],
+              [
+                889,
+                69
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1827,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                758,
+                514
+              ],
+              [
+                283,
+                514
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1212,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                760,
+                517
+              ],
+              [
+                327,
+                517
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3176,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                1003,
+                361
+              ],
+              [
+                596,
+                153
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3545,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                596,
+                287
+              ],
+              [
+                1003,
+                126
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1365,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                1000,
+                282
+              ],
+              [
+                599,
+                375
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1041,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                716,
+                515
+              ],
+              [
+                825,
+                515
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.194,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                600,
+                444
+              ],
+              [
+                999,
+                282
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1773,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                605,
+                508
+              ],
+              [
+                994,
+                508
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1366,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                97,
+                429
+              ],
+              [
+                501,
+                209
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1017,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                716,
+                516
+              ],
+              [
+                273,
+                516
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1811,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                1496,
+                116
+              ],
+              [
+                600,
+                116
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.0819,
+            "mirror": true,
+            "working_size": [
+              1600,
+              533
+            ],
+            "centers": [
+              [
+                597,
+                320
+              ],
+              [
+                1002,
+                481
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5891,
+            "mirror": false,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                402,
+                10
+              ],
+              [
+                513,
+                10
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2106,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                748,
+                57
+              ],
+              [
+                552,
+                57
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.5181,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                48,
+                56
+              ],
+              [
+                749,
+                56
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3356,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                319,
+                56
+              ],
+              [
+                222,
+                56
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.331,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                345,
+                56
+              ],
+              [
+                224,
+                56
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2193,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                379,
+                257
+              ],
+              [
+                141,
+                257
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1735,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                500,
+                141
+              ],
+              [
+                299,
+                141
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.146,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                143,
+                257
+              ],
+              [
+                164,
+                257
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.0976,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                388,
+                255
+              ],
+              [
+                241,
+                255
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.3387,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                319,
+                56
+              ],
+              [
+                219,
+                56
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1476,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                749,
+                197
+              ],
+              [
+                48,
+                112
+              ]
+            ],
+            "radius": 16,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.1506,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                437,
+                257
+              ],
+              [
+                164,
+                257
+              ]
+            ],
+            "radius": 10,
+            "reason": "background_check"
+          },
+          {
+            "method": "window",
+            "vote": 0.2504,
+            "mirror": true,
+            "working_size": [
+              800,
+              267
+            ],
+            "centers": [
+              [
+                239,
+                255
+              ],
+              [
+                388,
+                255
+              ]
+            ],
+            "radius": 7,
+            "reason": "background_check"
+          }
+        ]
+      },
+      {
+        "xref": 837,
+        "pages": [
+          5
+        ],
+        "size": [
+          1728,
+          1800
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 838,
+        "pages": [
+          6
+        ],
+        "size": [
+          1514,
+          852
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 840,
+        "pages": [
+          7
+        ],
+        "size": [
+          878,
+          454
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 841,
+        "pages": [
+          7
+        ],
+        "size": [
+          1394,
+          950
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 842,
+        "pages": [
+          7
+        ],
+        "size": [
+          1236,
+          826
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 844,
+        "pages": [
+          8
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 846,
+        "pages": [
+          9
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 854,
+        "pages": [
+          12
+        ],
+        "size": [
+          1600,
+          1600
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 855,
+        "pages": [
+          13
+        ],
+        "size": [
+          3600,
+          1600
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 857,
+        "pages": [
+          14
+        ],
+        "size": [
+          2200,
+          1000
+        ],
+        "state": "超过上限"
+      },
+      {
+        "xref": 860,
+        "pages": [
+          16
+        ],
+        "size": [
+          1800,
+          600
+        ],
+        "state": "超过上限"
+      }
+    ]
+  }
+]

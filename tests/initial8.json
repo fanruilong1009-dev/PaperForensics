@@ -1,0 +1,97 @@
+[
+  {
+    "doi": "10.1371/journal.pone.0053500",
+    "sha256": "59f3c605c07e4b28f53fe0395c538ac8657f6853a1ef1eb460ae439898d78c37",
+    "target": "15.94",
+    "found": [],
+    "count": 0
+  },
+  {
+    "doi": "10.1371/journal.pone.0167574",
+    "sha256": "a910849e574e403bb7507e4c01ff41f0fe3ab049815114f4ef86609161abd5cd",
+    "target": "16.32",
+    "found": [
+      [
+        7,
+        "F(1, 23) = 16.32, p = 0.001"
+      ]
+    ],
+    "count": 39
+  },
+  {
+    "doi": "10.1371/journal.pone.0114011",
+    "sha256": "6255a7f861046789a57e6bcbfde35e8c9b904906b80a7f757ebed54b99034828",
+    "target": "7.68",
+    "found": [],
+    "count": 0
+  },
+  {
+    "doi": "10.1371/journal.pone.0054780",
+    "sha256": "6dec0e028bb52c3283822ab04864aed75b403e7aa3e13c80d06d801a12347975",
+    "target": "6.52",
+    "found": [],
+    "count": 2
+  },
+  {
+    "doi": "10.1371/journal.pone.0140160",
+    "sha256": "c07d439e944d6a971aeb9ba0e5f0ae679de25b40c16f75955e2677f3d3c009ca",
+    "target": "6.51",
+    "found": [
+      [
+        12,
+        "F(1, 23) = 6.51, p = .012"
+      ]
+    ],
+    "count": 7
+  },
+  {
+    "doi": "10.1371/journal.pone.0032402",
+    "sha256": "754069e685294d42cd9d2a8a2efc8c21f791884a9fb88a7f1d22e529d17531ad",
+    "target": "28.35",
+    "found": [],
+    "count": 12
+  },
+  {
+    "doi": "10.1371/journal.pone.0177705",
+    "sha256": "06d22554dece7bdbda1f7877ea96adb530dd2f20f85ae6194bdd8cd17975c0a7",
+    "target": "8.58",
+    "found": [
+      [
+        7,
+        "F(1, 23) = 8.58, P = 0.007"
+      ]
+    ],
+    "count": 43
+  },
+  {
+    "doi": "10.1371/journal.pone.0222995",
+    "sha256": "5f45b91f5db358eabc503098306a8f808e25a829fdb973d6860717f864cb690a",
+    "target": "112.11",
+    "found": [
+      [
+        7,
+        "F(1, 23) = 112.11, p < .001"
+      ]
+    ],
+    "count": 8
+  },
+  {
+    "doi": "10.1371/journal.pone.0066291",
+    "sha256": "bb6684aa9b0659f367aeff1943a7eaaec1e11024f7f487265ff1ff611e0b6c4a",
+    "target": "9.36",
+    "found": [],
+    "count": 0
+  },
+  {
+    "doi": "10.1371/journal.pone.0236287",
+    "sha256": "85bd9c530e281349288f93052c7a6db4f39dc48e72ddec11d6b9ce425ef872e4",
+    "target": "0.49",
+    "found": [
+      [
+        9,
+        "F(1, 23) = 0.49, p = 0.49"
+      ]
+    ],
+    "count": 14
+  }
+]

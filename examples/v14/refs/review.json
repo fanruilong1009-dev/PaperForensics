@@ -1,0 +1,27 @@
+{
+  "file": "meta.json",
+  "sha256": "0e4fc929b465b22dbbf79ecd0b26940b753a18b6c4d03c75e523560149e4d80e",
+  "说明": [
+    {
+      "范围": "离线分析提供的登记记录与摘录。未列出更新不代表没有更正或撤稿，摘录不完整时不得判定虚构。"
+    }
+  ],
+  "引用复核": [
+    {
+      "标识": "10.1021/am300292v",
+      "位置": "public example",
+      "登记题名": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation",
+      "复核": "未提供原题名，未比对。该文的更新通知 · 撤稿 · 10.1021/acsami.9b11759。缺少引文主张或原文摘录，未检查内容支持度",
+      "来源": "https://api.crossref.org/works/10.1021/am300292v",
+      "查询时间": "2026-12-28T12:52:55.929040+00:00"
+    },
+    {
+      "标识": "10.1371/journal.pone.0141106",
+      "位置": "public example",
+      "登记题名": "Common Visual Preference for Curved Contours in Humans and Great Apes",
+      "复核": "缺少引文主张或原文摘录，未检查内容支持度",
+      "来源": "https://api.crossref.org/works/10.1371/journal.pone.0141106",
+      "查询时间": "2026-12-28T12:53:02.346007+00:00"
+    }
+  ]
+}

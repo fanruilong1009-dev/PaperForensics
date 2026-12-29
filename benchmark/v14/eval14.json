@@ -1,0 +1,2605 @@
+{
+  "prediction_sha": "6b9c5201937a42bf725d4764fd328475f5221896733498fe6d733f82f0eb42b0",
+  "rows": {
+    "train/103135.png": {
+      "sha": "c7d5221affa423de67f89338b1e53734489b180192ccb1a8cd75633ac044d27e",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.033,
+          0.028
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102209.png": {
+      "sha": "60d0bdf8b978c7de99f6f0481b7b0b062be5673de90eaab96d1f4669aa7b9138",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.495,
+        "axis": [
+          0.155,
+          0.085
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/100074.png": {
+      "sha": "9954c87a794207113d2c3dbd7d4f58796a4d00c5237cfc24bc37f7930e279424",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.001,
+        "axis": [
+          0.812,
+          0.854
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102796.png": {
+      "sha": "51a6b4e26e7dfff3a544771321d0a54ec49b5213c44ea8b70d8badc74ed466a6",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.004,
+        "axis": [
+          0.109,
+          0.873
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 16,
+      "groups": 1,
+      "secondary": 1,
+      "method": "local",
+      "positive": true
+    },
+    "train/103819.png": {
+      "sha": "9f5b00828567fc14a23ac5b38be8589681418589d0836f64a8a659657048bb63",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.079,
+        "axis": [
+          0.562,
+          0.215
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 234,
+      "covered": 234,
+      "groups": 1,
+      "secondary": 0,
+      "method": "V11",
+      "positive": true
+    },
+    "train/103672.png": {
+      "sha": "c9c6a255e7ba014ac5832f829115e858ebf6fbacf6e4694b35e91a28a0440fb1",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.022,
+          0.043
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/102423.png": {
+      "sha": "345e73629ca74f47bb1958c15dbb76f0e3fc310de177c092bb5e9ff19bd8c877",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.017,
+        "axis": [
+          0.874,
+          0.419
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/100169.png": {
+      "sha": "fcefc01a92d03ddf5fdfa3d1d884df60aa1eb57883c4669ecf939a8af580ae08",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.448,
+          0.337
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 389,
+      "covered": 389,
+      "groups": 2,
+      "secondary": 15,
+      "method": "V11",
+      "positive": true
+    },
+    "train/103585.png": {
+      "sha": "126f1ed1c23270b8ddb54d03f5af9addab48531be9966f1bc0c64768cbc7881b",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.007,
+        "axis": [
+          0.612,
+          0.2
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 5,
+      "method": null,
+      "positive": true
+    },
+    "train/103980.png": {
+      "sha": "516a5a64684a626456b320f08490bd23a9bbf99143205dee5cbb86ae8db1bdef",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.09,
+          0.066
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101667.png": {
+      "sha": "d0c419f6a244c87d84e2fa55dc133fadad2602137009bf579347337bbc920bbf",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.059,
+        "axis": [
+          0.349,
+          0.425
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 220,
+      "covered": 220,
+      "groups": 2,
+      "secondary": 1,
+      "method": "V11",
+      "positive": true
+    },
+    "train/102407.png": {
+      "sha": "4ab39a29d552bb777277fba187dd8203a2ab7b68163496c0a0fbbf33c81169fe",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.025,
+          0.033
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 10,
+      "covered": 9,
+      "groups": 1,
+      "secondary": 0,
+      "method": "V11",
+      "positive": true
+    },
+    "train/103968.png": {
+      "sha": "63ee52b7a35510e76eb2e4d5a916ff6a507ee86e9efcdf6a0629bcd904e0cdf7",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.96,
+          0.068
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 70,
+      "covered": 70,
+      "groups": 1,
+      "secondary": 0,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100003.png": {
+      "sha": "289021e455c57a52d98212709a133ae3d9dc051135ec8f0cf1646dc9a4914282",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.064,
+        "axis": [
+          0.323,
+          0.321
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 1,
+      "method": null,
+      "positive": false
+    },
+    "train/101551.png": {
+      "sha": "fcda0a3f05808c0f877ff67e25e10253434f3304e85e8b43ad5f7da73628fbc3",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.206,
+          0.069
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 16,
+      "groups": 1,
+      "secondary": 0,
+      "method": "local",
+      "positive": true
+    },
+    "train/100078.png": {
+      "sha": "948234171d933cf444d1698d4f23ce2b1bcb9f85a0ad654a5cceb8ffa0bdd9d6",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.043,
+        "axis": [
+          0.266,
+          0.299
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/100635.png": {
+      "sha": "a2403f5c86dd2f7b56fe25b5ae7260d1b60e34acac5372104914ec32bacfb934",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.002,
+        "axis": [
+          0.332,
+          0.334
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/103198.png": {
+      "sha": "270a98467493fba92fe4b6db6a9c37af071b39ddfd4561d0d7b0ef222528d70b",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.004,
+        "axis": [
+          0.554,
+          0.154
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 3,
+      "method": null,
+      "positive": false
+    },
+    "train/102643.png": {
+      "sha": "b5cc457b64735ffb93fb9747612092a2ff7027f4f5e600de1f14902e8ec473b0",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.02,
+        "axis": [
+          0.328,
+          0.324
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 13,
+      "covered": 13,
+      "groups": 1,
+      "secondary": 0,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100237.png": {
+      "sha": "5e1e6bf6ce8146b2c6dc75ee474b44fbc95ff90182d5e22748f85a6b75f63d17",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.998,
+          1.0
+        ]
+      },
+      "v12": "insufficient",
+      "v13": "insufficient",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 2,
+      "method": null,
+      "positive": false
+    },
+    "train/102532.png": {
+      "sha": "78223daf48db1ab5716467c605e861e4838adbc3a93d10f02e8f20113d036807",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.109,
+          0.082
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/103287.png": {
+      "sha": "97a292ea3ed17455a7b8e914048ad0a588b301e1f0079dbe223cbe574c79bb9e",
+      "state": "\u4ec5 V12",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.165,
+        "axis": [
+          0.266,
+          0.176
+        ]
+      },
+      "v12": "candidate",
+      "v13": "no_candidate",
+      "pairs": 16,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 17,
+      "method": "local",
+      "positive": true
+    },
+    "train/102310.png": {
+      "sha": "fed18c15de7db460db8fc649eece55805bd0aa4e4e952b1ca5a7951c969881c0",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.002,
+        "axis": [
+          0.314,
+          0.303
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 10,
+      "covered": 10,
+      "groups": 3,
+      "secondary": 0,
+      "method": "V11",
+      "positive": true
+    },
+    "train/102533.png": {
+      "sha": "471f4210deca4f2effae7eed36f2268742be8fadc2408a0c93675630a87a1edf",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.008,
+        "axis": [
+          0.291,
+          0.352
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/103554.png": {
+      "sha": "5694ba28cba21b97abee93d6eb0b59da1b14fa0793b2329637bc2d827abf6e18",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.251,
+          0.564
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 13,
+      "method": null,
+      "positive": false
+    },
+    "train/100208.png": {
+      "sha": "8e315453e58ebedad4cc1ba3420c2ff0880e30bd812ea840b752df7f7b699945",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.012,
+          0.014
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/103123.png": {
+      "sha": "40b225a2a79aa0edb8d19227bd6435dd673ff0bfc4bb62644534cbf474e6d2fa",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.005,
+        "axis": [
+          0.35,
+          0.348
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/101408.png": {
+      "sha": "a56c700cb070f305c5dfbe24f6dd35f106e2806f2efb2989a400ee7b653059d7",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.608,
+        "axis": [
+          0.16,
+          0.058
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/103285.png": {
+      "sha": "ba72bc3996e5e0e476820996a2e2eb835522f7501c529732fcb0c522ed11acbc",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.001,
+        "axis": [
+          0.438,
+          0.426
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/103305.png": {
+      "sha": "773cd9c27b76c332a70a2a9ffa3ba4627f049bb46a50eb13e3954aa9099cd5af",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.054,
+          0.047
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/103362.png": {
+      "sha": "a51cead9265875b4e4282ac3a7d3a69034e8b85f8660c1d0c829acce864f6edc",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.131,
+          0.244
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 10,
+      "groups": 1,
+      "secondary": 0,
+      "method": "local",
+      "positive": true
+    },
+    "train/101614.png": {
+      "sha": "50e8b2814176e590b75e205625f03f227f7918028d9b3c7451b98b2772cb86ed",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.078,
+          0.086
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 11,
+      "groups": 2,
+      "secondary": 0,
+      "method": "local",
+      "positive": true
+    },
+    "train/101296.png": {
+      "sha": "21470192196742befc773cd019974404481e9d15da4fe86bc352a4e6bb514b29",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.7,
+          0.202
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 19,
+      "covered": 19,
+      "groups": 1,
+      "secondary": 30,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100466.png": {
+      "sha": "196be3c195f560d9df4e63acbc64505761855f44291cfca08e888efe2f3ecdfa",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.012,
+        "axis": [
+          0.175,
+          0.63
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 89,
+      "covered": 89,
+      "groups": 1,
+      "secondary": 2,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100166.png": {
+      "sha": "2428a393b8569631bdc887a6c5a8258b7689b74ecf550f2bafd6996deb93aef9",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.078,
+          0.062
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102447.png": {
+      "sha": "8a0c1903b6ae502601c42164f30a40846f8f94485828f06cb00ece6cdbe6b04d",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.078,
+          0.086
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101945.png": {
+      "sha": "4bd714729f53b6a09c72a722066372ed42768e9854fd8a1a3a9487dde0b250a4",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.262,
+        "axis": [
+          0.425,
+          0.435
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 17,
+      "covered": 17,
+      "groups": 1,
+      "secondary": 2,
+      "method": "V11",
+      "positive": true
+    },
+    "train/102146.png": {
+      "sha": "56cd3ea23626c9debcc83ff6b1354999aaa3c86fe0466927e12fa399fd809857",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.051,
+          0.047
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/100411.png": {
+      "sha": "1201cb63952bb3768a7676fcc2986eb595f3df6383e53b1a34cb7f96c7da9f52",
+      "state": "\u4f4d\u7f6e\u9700\u6838",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.005,
+        "axis": [
+          0.995,
+          1.0
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 0,
+      "groups": 3,
+      "secondary": 33,
+      "method": "local",
+      "positive": true
+    },
+    "train/103696.png": {
+      "sha": "256deab6f2f0b19f18ab7caaf398b167481a0c8bc1b923f0867cdaac3f8500eb",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.564,
+          0.12
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 11,
+      "method": null,
+      "positive": false
+    },
+    "train/100100.png": {
+      "sha": "3ce41e486005439a62ba58d6b282828a7d24a4046b09b44d1035f291ac068764",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          1.0,
+          0.149
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/103678.png": {
+      "sha": "dd9d6ec70e45501adcf38ec7f1f235ee6ad2fdd48a23f9340504d4f580b5c2c8",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.012,
+          0.014
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/103754.png": {
+      "sha": "b72aef16fc970f8811ab25dab6e110ab7ada280eb1312b1c8df25be72dc4b1aa",
+      "state": "\u4ec5 V12",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.076,
+          0.103
+        ]
+      },
+      "v12": "candidate",
+      "v13": "no_candidate",
+      "pairs": 16,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": "local",
+      "positive": true
+    },
+    "train/103818.png": {
+      "sha": "b2e26a72ed7273b30b48aac6087cf6757140cc47500a86425696f232e7609359",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.001,
+        "axis": [
+          0.348,
+          0.367
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 477,
+      "covered": 477,
+      "groups": 1,
+      "secondary": 1,
+      "method": "V11",
+      "positive": true
+    },
+    "train/101868.png": {
+      "sha": "31b01437543f89ac4d0c57ff2d6c74b0c8305624ac9f9ee20f879866c99390d6",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.361,
+          0.34
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102945.png": {
+      "sha": "2707dc0c2bdd78db2e97740bb91d9aa024a926d9ac87fe869332b237f1b6b6cb",
+      "state": "\u5148\u6838\u56fe\u8868\u5143\u7d20",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          1.0,
+          0.366
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 96,
+      "covered": 96,
+      "groups": 1,
+      "secondary": 1,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100598.png": {
+      "sha": "29f8cf149e0db75f1110293177e3f5c551b8399657c0990c90e0cb488a1f8b99",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.026,
+          0.023
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 12,
+      "groups": 1,
+      "secondary": 0,
+      "method": "local",
+      "positive": true
+    },
+    "train/102736.png": {
+      "sha": "910d6e8d87924b969ee83417eca3705d49fbdac06ecfee1136bc41d54fd5fbbd",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.07,
+          0.105
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/100377.png": {
+      "sha": "f23f873d0bc526f6a109b5ca8e1788b0ee9c4ef2c38da42b4050322e9d793bd4",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.446,
+          0.261
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 342,
+      "covered": 342,
+      "groups": 2,
+      "secondary": 20,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100825.png": {
+      "sha": "abcf60662c632f7c760c9f785838a2cd793a4d6eb12376d4e5bd28ea3b5332ab",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.09,
+          0.062
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/103325.png": {
+      "sha": "88f280a2dfcf52d1dea48f1abbf92ac8afca4b83686bc03f0abe2ab7c6a7674c",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.029,
+          0.041
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101552.png": {
+      "sha": "fc787582f9f15f3d0bd1adbd9730e98ad67bacbc483707d701dec1d14c4bf0f8",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.015,
+          0.014
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 16,
+      "groups": 2,
+      "secondary": 0,
+      "method": "local",
+      "positive": true
+    },
+    "train/102704.png": {
+      "sha": "925b3e08df4d9c5fe63abf3e76fad65ed29d4aff52ef9f0d7213cb1b2c98df61",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.264,
+        "axis": [
+          0.089,
+          0.036
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/101824.png": {
+      "sha": "a88be3d664ea24d58948c43ae9f8bdd5609f919484ae3e04f62316ee84cc06a9",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.605,
+          0.171
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 162,
+      "covered": 162,
+      "groups": 1,
+      "secondary": 5,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100472.png": {
+      "sha": "92a89b2048dd50fe96db3743407b3c76e47ec5a4878b693e415f3c8a2ec74296",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.047,
+          0.051
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/103410.png": {
+      "sha": "ca5025d7ad71aef558c3d7fc671a1ee6071efb19318dea24be8d47df801c91b9",
+      "state": "\u5148\u6838\u56fe\u8868\u5143\u7d20",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.036,
+        "axis": [
+          0.322,
+          0.806
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 208,
+      "covered": 208,
+      "groups": 1,
+      "secondary": 0,
+      "method": "V11",
+      "positive": true
+    },
+    "train/102344.png": {
+      "sha": "810265a7defcc6cfbacf0d052bbcea811057d8fe68b3e5bde55ae8300311231f",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.412,
+          0.366
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/103166.png": {
+      "sha": "a6c301ab2c45bc3fda8b1f447ce67a3845a2de89fb002cd35b16b3ade94e76f8",
+      "state": "\u5148\u6838\u56fe\u8868\u5143\u7d20",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.084,
+        "axis": [
+          0.76,
+          0.508
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 80,
+      "covered": 80,
+      "groups": 1,
+      "secondary": 2,
+      "method": "V11",
+      "positive": true
+    },
+    "train/101347.png": {
+      "sha": "fb602fb37b1516b88c024638726d673e106e1ce8fcc9b3d071cd84b2f4cb25c6",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.001,
+        "axis": [
+          0.594,
+          0.152
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 423,
+      "covered": 423,
+      "groups": 1,
+      "secondary": 1,
+      "method": "V11",
+      "positive": true
+    },
+    "train/103532.png": {
+      "sha": "f3a713cae60985aff8f74181adbd5a2947c09f1b61a83f6928fe8b95cae7026a",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.015,
+          0.014
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102093.png": {
+      "sha": "1576440887496271353fb5ab1a451eec4efa29a9edf429619e33cb723ade7896",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.035,
+        "axis": [
+          0.323,
+          0.38
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/102602.png": {
+      "sha": "61c15b891401982e74fbe240498c073056b65989bb8347e079ddda3bd30707d2",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.032,
+          0.035
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/100261.png": {
+      "sha": "9a2e8e251c77420bb94ff54fe5cbc816bd8b9e5fe543bc5af12b55a73104c84d",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.971,
+          0.133
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 10,
+      "method": null,
+      "positive": true
+    },
+    "train/101509.png": {
+      "sha": "44dfcb7b8bc1e2cb630f89847f63c523c3e925d6f7fa31bde3fd6d696a1fe0fb",
+      "state": "\u7279\u5f81\u4e0d\u8db3",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.05,
+          0.005
+        ]
+      },
+      "v12": "insufficient",
+      "v13": "insufficient",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101080.png": {
+      "sha": "30d661a1f274069f4560be4644b55ada8f834c25ac6ab88e8e83a9bcb7e7eecb",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.022,
+        "axis": [
+          0.401,
+          0.406
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102267.png": {
+      "sha": "a3f631023b30fa8f8bb4d2b28a1d6bf1d863b2fae45d29c92909433e7d2508d8",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.09,
+          0.07
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/101572.png": {
+      "sha": "f7398032013590799535eaa10d10c73652b37f8d730b0d69500042c14c1db0e0",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.015,
+          0.014
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/102896.png": {
+      "sha": "9c10f1bd5e589ce53650b6beee2676486195f1360086e1dcdcba5ef922374d4d",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.029,
+          0.023
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102067.png": {
+      "sha": "79ee9862ab64f8d90ffd3f2066b2a21c22f5121d8758133f3f8c2d10e7a7b21c",
+      "state": "\u4ec5 V13",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.017,
+          0.043
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 3,
+      "secondary": 3,
+      "method": null,
+      "positive": true
+    },
+    "train/100926.png": {
+      "sha": "6cf36bceaba3f4c4f6ac3f886df7716b665143e51d2b1d1e886c0f0cfe627173",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.633,
+          0.209
+        ]
+      },
+      "v12": "insufficient",
+      "v13": "insufficient",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 2,
+      "method": null,
+      "positive": false
+    },
+    "train/100419.png": {
+      "sha": "6e565dc70e4d6cc8b833c98d16820893375f0f62f8c0d8966a3dfb1384f6c34b",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.062,
+        "axis": [
+          0.122,
+          0.108
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101846.png": {
+      "sha": "ed5a4cff8ba4f23eb0947c79c5d4043bab8fc1d3be7a409270cb555079c51eca",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.371,
+          0.268
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 497,
+      "covered": 497,
+      "groups": 1,
+      "secondary": 1,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100096.png": {
+      "sha": "c9398fac453056337347d0ab9a40b8c9ec4acf1526ae1fd12960cea99569fcf4",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.006,
+        "axis": [
+          0.443,
+          0.367
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 18,
+      "covered": 18,
+      "groups": 1,
+      "secondary": 0,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100558.png": {
+      "sha": "b06d0a047091ac5ea84f76d6a0bc8ec3d8f948d7bdf39a584be1cd934e91c4f2",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.611,
+        "axis": [
+          0.217,
+          0.069
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 3,
+      "method": null,
+      "positive": false
+    },
+    "train/100896.png": {
+      "sha": "efbb2ff50f665fb685bdb8f1e285a8738d8648436e7a5c69b07086c09aa597b8",
+      "state": "\u4ec5 V12",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.017,
+        "axis": [
+          0.718,
+          0.342
+        ]
+      },
+      "v12": "candidate",
+      "v13": "no_candidate",
+      "pairs": 16,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": "local",
+      "positive": true
+    },
+    "train/101341.png": {
+      "sha": "e91e127e4c34b1007d7f366e8c6afb96cc8824f5e999022eea50901ec9da5a13",
+      "state": "\u4ec5 V13",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.011,
+        "axis": [
+          0.446,
+          0.444
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 2,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/103068.png": {
+      "sha": "4eb7a4303e3927002fae6fc260fbc6c7303bf1f90491ba4f8e86111ef5b4165e",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.025,
+        "axis": [
+          0.245,
+          0.111
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 11,
+      "method": null,
+      "positive": false
+    },
+    "train/102514.png": {
+      "sha": "ed3456a216632c17f58d89f4057853347190dbdc2ccbfde096eb5a0fd670d5b1",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.188,
+          0.188
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/102828.png": {
+      "sha": "1dec695534705f49a271b8d4efa82cc98a15baae1b4c1bb81eb689912940f579",
+      "state": "\u4ec5 V12",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.064,
+        "axis": [
+          0.76,
+          0.932
+        ]
+      },
+      "v12": "candidate",
+      "v13": "no_candidate",
+      "pairs": 16,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 4,
+      "method": "local",
+      "positive": true
+    },
+    "train/102435.png": {
+      "sha": "b5ef8aee633f2401fff31382b35a2fecd111bf940e5b33fd5eef1be58ddbfe5f",
+      "state": "\u4ec5 V12",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.0,
+          0.0
+        ]
+      },
+      "v12": "candidate",
+      "v13": "no_candidate",
+      "pairs": 16,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 5,
+      "method": "local",
+      "positive": false
+    },
+    "train/102950.png": {
+      "sha": "97afb6706995771b603965996c44704f765bc21cd999148ed1609d82280de3e8",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.251,
+        "axis": [
+          0.241,
+          0.228
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 23,
+      "covered": 23,
+      "groups": 1,
+      "secondary": 0,
+      "method": "V11",
+      "positive": true
+    },
+    "train/101147.png": {
+      "sha": "f27499fe51b0805c859051fa124bb3addc6d35f604ae1f3a084906ba7a108e17",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.037,
+          0.041
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102748.png": {
+      "sha": "55f6b4001d9379841e550d1417a01698b1002e9d1a97354838b6c92d19c378a6",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.005,
+        "axis": [
+          0.102,
+          0.096
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/102582.png": {
+      "sha": "93e818256005e56cdb028044d6abdfc2d377d1310d1c6734aaaa08b7c9bd54c0",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.03,
+        "axis": [
+          0.391,
+          0.374
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101729.png": {
+      "sha": "2dca440453630b7fd791e238d946f0bdf75be1d3505011bc84ac3a7d572424c3",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.091,
+          0.086
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101798.png": {
+      "sha": "d7bab1ac76bc19e79263bdced9c0499a4670c8003020a5ceb36d5bde1b799209",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.429,
+          0.423
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/101478.png": {
+      "sha": "811a15b225201b64eca1029a216a6d8c5d86127ecd0d038211f45371d14e6bf2",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.033,
+        "axis": [
+          0.216,
+          0.214
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/100415.png": {
+      "sha": "c76f88b6c1bd632671145dbda7fe27954b71df2c38a636a2b9ddf8221bba8539",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.016,
+        "axis": [
+          0.292,
+          0.365
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102536.png": {
+      "sha": "5c57bfd47eb8389ac21d485058813914204e83cf2285896a1fddb2fa7a21bdf9",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.994,
+          0.99
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": true
+    },
+    "train/102584.png": {
+      "sha": "1699807f9282e5790b1dcf6b832d201caf6ffcc190a20c6f5f386b7e9f5006d3",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.085,
+        "axis": [
+          0.109,
+          0.238
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/104153.png": {
+      "sha": "025936fe6cd692ee24053d9580b22aa65f45cbafe5d4fe7c461311667d454eeb",
+      "state": "\u6b21\u7ea7\u5019\u9009",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.004,
+        "axis": [
+          0.36,
+          0.101
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 19,
+      "method": null,
+      "positive": true
+    },
+    "train/103154.png": {
+      "sha": "f0397084ce1117cacbd65c5891263f368d8f8a3dfecf92c78e0b776f277ec18d",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.023,
+          0.02
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102869.png": {
+      "sha": "88eb9c3ac25d81bbc69eb676cbad15e425cfe11ff8be8820ec14ccbdd201e8e5",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.0,
+          0.0
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101861.png": {
+      "sha": "899ef0595435e5f2b34399e4c8e054280c23f1c1cef5531a18d0a514f4cef977",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u7eb9\u7406\u56fe"
+        ],
+        "checks": [
+          "\u6838\u5bf9\u53d6\u666f\u3001\u6807\u5c3a\u3001\u5e95\u56fe\u548c\u81ea\u7136\u91cd\u590d\u7ed3\u6784\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.013,
+        "axis": [
+          0.44,
+          0.451
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/102439.png": {
+      "sha": "8875646d6d45ed9dc8bfca770b973ca9d85bfc85508c7e620b3d5a978f6d0e29",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          1.0,
+          0.075
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 11,
+      "covered": 11,
+      "groups": 1,
+      "secondary": 4,
+      "method": "V11",
+      "positive": true
+    },
+    "train/100467.png": {
+      "sha": "6e58e959840c12d2343c83935b9b02b499e0de4495c4479f18b4b9b00ad627e9",
+      "state": "\u5148\u6838\u56fe\u8868\u5143\u7d20",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.997,
+          0.969
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 12,
+      "groups": 1,
+      "secondary": 24,
+      "method": "local",
+      "positive": true
+    },
+    "train/104062.png": {
+      "sha": "cd262445b26ce925d62de3d83de9263a8866de3b407696d23552896c94b6ccb3",
+      "state": "\u4ec5 V12",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.026,
+          0.027
+        ]
+      },
+      "v12": "candidate",
+      "v13": "no_candidate",
+      "pairs": 12,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 1,
+      "method": "V11",
+      "positive": true
+    },
+    "train/102182.png": {
+      "sha": "86745efb30016942fde8ff634d7fc90396b3ed873807c8f5f31ab8c10ba08577",
+      "state": "\u4ec5 V12",
+      "route": {
+        "types": [
+          "\u5750\u6807\u6216\u7f51\u683c"
+        ],
+        "checks": [
+          "\u5148\u6392\u9664\u5750\u6807\u8f74\u3001\u7f51\u683c\u3001\u56fe\u4f8b\u548c\u9762\u677f\u8fb9\u754c\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.04,
+        "axis": [
+          0.354,
+          0.885
+        ]
+      },
+      "v12": "candidate",
+      "v13": "no_candidate",
+      "pairs": 16,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 20,
+      "method": "local",
+      "positive": false
+    },
+    "train/100126.png": {
+      "sha": "b46cccca75261f1c6efe79f823ec63c4f560d2144d275368547fb37315c49191",
+      "state": "\u672a\u63d0\u793a",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.034,
+          0.039
+        ]
+      },
+      "v12": "no_candidate",
+      "v13": "no_candidate",
+      "pairs": 0,
+      "covered": 0,
+      "groups": 0,
+      "secondary": 0,
+      "method": null,
+      "positive": false
+    },
+    "train/101128.png": {
+      "sha": "5a8b838fa8543db40f016dfff2d47cbe44a81950ac4706b15cf3f8f8b7774e9e",
+      "state": "\u4f4d\u7f6e\u91cd\u5408",
+      "route": {
+        "types": [
+          "\u672a\u5b9a"
+        ],
+        "checks": [
+          "\u4e0d\u80fd\u4ec5\u9760\u50cf\u7d20\u5224\u5b9a\u56fe\u79cd\uff0c\u9700\u6838\u5bf9\u539f\u56fe\u3002"
+        ],
+        "basis": "\u50cf\u7d20\u542f\u53d1\u5f0f",
+        "white": 0.0,
+        "axis": [
+          0.018,
+          0.02
+        ]
+      },
+      "v12": "candidate",
+      "v13": "candidate",
+      "pairs": 16,
+      "covered": 16,
+      "groups": 1,
+      "secondary": 0,
+      "method": "local",
+      "positive": true
+    }
+  }
+}

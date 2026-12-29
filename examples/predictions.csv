@@ -1,0 +1,7 @@
+sample_id,split,actual,predicted
+A,train,1,
+A,test,1,1
+B,test,0,1
+C,test,1,0
+D,test,1,1
+E,test,0,0

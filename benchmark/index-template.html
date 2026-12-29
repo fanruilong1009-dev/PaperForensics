@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PaperForensics V9 · 300 篇论文复核索引</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:#13364b;font:16px/1.68 "Noto Sans CJK SC",system-ui,sans-serif}main{max-width:970px;margin:auto;padding:22px}
+section,details{background:white;padding:26px;margin:12px 0;border-radius:12px}header{color:#006d68;letter-spacing:1.6px;font-size:13px;font-weight:bold;border-top:5px solid #006d68;padding-top:14px}
+h1{font-size:28px;line-height:1.45}h2{font-size:19px;color:#006d68;margin-top:26px}strong,b,a{color:#006d68}aside{background:#e6f3f1;padding:15px;border-left:4px solid #047b73}small{color:#4e6776;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px;border-bottom:1px solid #dce5e9}th{background:#edf5f6}i{height:11px;display:inline-block;background:#187c77;margin-right:10px}.line{display:flex;gap:8px;flex-wrap:wrap}button,select,input{font:inherit;color:inherit;padding:8px 10px;border:1px solid #b7cbd4;background:white;border-radius:7px;max-width:100%}button,summary,select{cursor:pointer}summary{font-weight:bold;overflow-wrap:anywhere}article{padding:10px;background:#fff5ea;border-left:3px solid #d79e5f;margin:8px 0}a{text-underline-offset:3px}details{padding:14px 20px}em{font-style:normal;float:right;color:#a04822}.n{float:right}
+@media screen and (max-width:680px){main,section{padding:12px}h1{font-size:22px}td,th{font-size:12px;padding:4px}em{float:none;display:block}i{display:none}}
+@page{size:A4;margin:0}
+@media print{body{background:white;font-size:15px;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{padding:0}.page{break-after:page;padding:49px 54px;margin:0}#desk,#items,.online{display:none}#end{break-after:auto}h1{font-size:29px}a{text-decoration:none}}
+</style><main>
+<section class="page"><header>PAPERFORENSICS　/　09　　<span class="n">01　结论</span></header>
+<h1>300 篇真实论文，筛查提示能说明什么？</h1>
+<aside><strong>提示适合安排复核顺序，不能用来认定造假。</strong><br>更正组有 48 篇触发提示，多于撤稿组的 40 篇。对照组也有 25 篇触发提示。仅凭是否出现提示，无法区分不端、无意错误和正常复用。</aside>
+<h2>每组 100 篇，按论文计数</h2>
+<table><tr><th>分组</th><th>有提示</th><th>无提示</th><th>提示条数</th></tr>
+<tr><td>A　不端相关撤稿</td><td><i style="width:100px"></i>40</td><td>60</td><td>79</td></tr>
+<tr><td>B　无意错误更正</td><td><i style="width:120px"></i>48</td><td>52</td><td>96</td></tr>
+<tr><td>C　无已知更新对照</td><td><i style="width:62px"></i>25</td><td>75</td><td>59</td></tr>
+<tr><td>合计</td><td>113</td><td>187</td><td>234</td></tr></table>
+<p>沿用 V8 单篇自动初筛规则。每篇至少一条“待复核”才计入有提示。“材料不足”单独记录。撤稿组 60 篇未提示，不代表已确认漏检了 60 篇造假论文。对照组也未逐条独立裁决，因此 25% 不能当作真实误报率。</p>
+<h2>检查实际覆盖了什么？</h2>
+<table><tr><th>分组</th><th>有位图配对</th><th>有统计复算</th><th>图片提示</th><th>统计提示</th></tr>
+<tr><td>A</td><td>94</td><td>1</td><td>40</td><td>0</td></tr><tr><td>B</td><td>90</td><td>2</td><td>47</td><td>1</td></tr><tr><td>C</td><td>83</td><td>9</td><td>25</td><td>3</td></tr><tr><td>共计（篇）</td><td>267</td><td>12</td><td>112</td><td>4</td></tr></table>
+<p>共处理 4,605 页，完成 4,473 对位图比较和 112 条统计复算。图片与统计提示有重叠。32 篇没有得到这两类检查结果，不能视为通过审查。</p>
+<a class="online" href="#desk">跳到 300 篇可检索明细 ↓</a></section>
+<section class="page"><header>PAPERFORENSICS　/　09　　<span class="n">02　图号复核</span></header>
+<h1>全篇出现提示，是否找对了图？</h1>
+<p>从更正通知中选取 8 篇明确指出跨图复用的论文，把原文图号对应到当前 PDF 的位图对象。<b>其中 5 篇有提示，4 篇提示命中了指定对象对。</b> 点击论文编号打开更正通知。</p>
+<table><thead><tr><th>索引</th><th>论文编号</th><th>指定图号</th><th>全篇有提示</th><th>图对命中</th></tr></thead><tbody id="checks"></tbody></table>
+<p>例如编号 138 的论文有提示，但没有指向通知所列的图 3 和图 4。对象对命中仍不代表匹配点位于问题子图。8 篇为定向抽查，不能据此估算总体召回率。</p>
+<h2>两条有正常解释的提示</h2>
+<aside><b>217　共同图例</b><br>第 19 页两张性能图的首对提示中，62 个匹配点都集中在图例里。曲线不同，不能根据图例的一致性认定实验数据复用。</aside>
+<p><b>226　共同底图</b><br>第 5 页和第 9 页展示同一地区。地图共用道路和地理边界，叠加的数据层不同。复核时应区分背景和实验结果。</p>
+<p>下一轮建议分别记录整图、子图和具体区域的匹配表现，把图例、坐标轴和底图作为干扰对照。</p></section>
+<section class="page" id="end"><header>PAPERFORENSICS　/　09　　<span class="n">03　方法</span></header>
+<h1>样本如何选择，结果如何复查</h1>
+<p>本次样本来自 PLOS ONE，固定每组 100 篇。原始 PDF 的 DOI 和文件哈希去重。初筛程序只接收 PDF，原页可能存在撤稿水印。候选筛查和选样并行，选样过程中看过部分汇总，未采用预注册双盲设计。</p>
+<h2>A　不端相关撤稿记录</h2>
+<p>从 Crossref 发布的 Retraction Watch 快照选取撤稿记录，要求有明确作者不端、伪造篡改或剽窃标签。仅有调查或质疑不纳入。核对原文和通知关联。标签反映公开记录，不替代机构裁决。</p>
+<p>按优先级分组，49 篇有作者不端或伪造篡改记录，其中 14 篇触发提示。其余 51 篇有剽窃记录，其中 26 篇触发提示。单篇自动初筛无法排除跨文献剽窃。</p>
+<h2>B　通知明确说明出现无意差错的更正记录</h2>
+<p>从 Europe PMC 检索更正，再核对 PLOS 通知中的误用、遗漏、排版错误等措辞和原文 DOI。更正可能涉及出版流程。下载到的论文可能已经修正，通知文字也无法独立证明作者的主观状态。</p>
+<h2>C　无已知更新的对照</h2>
+<p>从 2018 年第一季度的 Europe PMC 候选中选取，排除 Retraction Watch 快照已记录的 DOI，并检查 Crossref 更新字段。三组年份、图数和研究类型未匹配，比例不宜外推到其他期刊。</p>
+<h2>复核边界与来源</h2>
+<p>每篇最多取 8 个可读位图对象，短边至少 96 像素、总像素不超过 600 万。统计只覆盖支持的 t、F 和 Pearson r 表达式。未得到统计结果的论文不能计为统计正确。</p>
+<p><a href="https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/">Crossref / Retraction Watch</a>　<a href="https://europepmc.org/">Europe PMC</a>　<a href="https://journals.plos.org/plosone/">PLOS ONE</a></p><small>配套索引提供 DOI、通知和原始 PDF 哈希。压缩包内 benchmark/papers.json 可供重新汇总。原始论文不随包发布。</small></section>
+<section id="desk"><header>逐篇复核　/　300 篇</header><p>点击条目展开。编号请输入三位数字，例如 217。</p>
+<div class="line"><input id="q" placeholder="编号、DOI 或标签"><select id="group"><option value="">全部分组</option><option>A</option><option>B</option><option>C</option></select><select id="status"><option value="">所有结果</option><option value="alert">有提示</option><option value="quiet">无提示</option><option value="image">图片提示</option><option value="stat">统计提示</option><option value="target">指定图对</option><option value="none">两类均无结果</option></select><button id="clear">清空</button><button id="export">导出 JSON</button></div><p id="count"></p></section><div id="items"></div></main>
+<script type="application/json" id="data">DATAHERE</script><script>
+const $=id=>document.getElementById(id),rows=JSON.parse($('data').textContent),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),link=(d,s)=>'<a target="_blank" rel="noreferrer" href="https://doi.org/'+esc(d)+'">'+s+'</a>';
+function hit(r){return r.observed.flags.some(f=>f.kind==='image'&&r.target.every(v=>f.location.split('xref ').slice(1).some(t=>parseInt(t)===v[2])))}
+$('checks').innerHTML=rows.filter(r=>r.target).map(r=>'<tr><td>'+r.id+'</td><td>'+link(r.notice,r.doi.slice(-7))+'</td><td>'+r.target.map(a=>a[0]).join(' 与 ')+'</td><td>'+(r.observed.flags.length?'有':'无')+'</td><td>'+(hit(r)?'是':'否')+'</td></tr>').join('');
+let subset;
+function render(){
+let q=$('q').value.trim().toLowerCase(),g=$('group').value,k=$('status').value;
+subset=rows.filter(r=>{let v=r.observed;return (!g||g===r.group)&&(!q||(/^\d{3}$/.test(q)?r.id===q:[r.doi,r.notice,r.reason].join(' ').toLowerCase().includes(q)))&&(!k||(k==='alert'?v.flags.length:k==='quiet'?!v.flags.length:k==='target'?r.target:k==='none'?!v.statistics&&!v.pairs:v.flags.some(f=>f.kind===k)))});
+$('count').textContent=subset.length+' 篇 · '+subset.filter(r=>r.observed.flags.length).length+' 篇有提示 · '+subset.reduce((n,r)=>n+r.observed.flags.length,0)+' 条提示';
+$('items').innerHTML=subset.map(r=>{let v=r.observed;return '<details><summary><em>'+v.flags.length+' 条提示</em>'+r.id+'　'+r.group+' 组　'+r.year+'　'+esc(r.doi)+'</summary><p>'+link(r.doi,'原文')+'　'+(r.notice?link(r.notice,r.group==='A'?'撤稿通知':'更正通知'):'<a target="_blank" rel="noreferrer" href="https://api.crossref.org/works/'+esc(r.doi)+'">Crossref 元数据</a>')+'</p><p>分组依据　'+esc(r.reason)+'</p><p>'+v.pages+' 页　'+v.pairs+' 对位图　'+v.statistics+' 条统计复算　'+v.insufficient+' 条材料不足</p>'+(r.target?'<p>'+r.target.map(x=>'图 '+x[0]+'（第 '+x[1]+' 页，xref '+x[2]+'）').join(' ↔ ')+(hit(r)?' 命中对象对':' 未命中对象对')+'</p>':'')+v.flags.map(f=>'<article>'+esc(f.location)+'　'+esc(f.evidence)+'<br>'+esc(f.explanation)+'</article>').join('')+'<small>PDF SHA-256　'+r.sha+'</small></details>'}).join('')||'没有匹配的条目'}
+$('group').onchange=$('status').onchange=$('q').oninput=render;$('clear').onclick=()=>{$('q').value=$('group').value=$('status').value='';render()};
+$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(subset,null,2)],{type:'application/json'}));a.download='selection.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2500)};render()
+</script></html>

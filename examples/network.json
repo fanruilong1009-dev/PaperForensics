@@ -1,0 +1,4 @@
+{"papers":[
+{"id":"P01","authors":["Author A","Author B"],"datasets":["Dataset 1"],"cites":["P02"]},
+{"id":"P02","authors":["Author B"],"datasets":["Dataset 2"],"cites":["P03"]},
+{"id":"P03","authors":["Author C"],"datasets":["Dataset 1"],"cites":[]}]}

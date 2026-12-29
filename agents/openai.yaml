@@ -1,0 +1,13 @@
+interface:
+  display_name: 理工科论文证据核查
+  short_description: 核对理工科论文的统计结果、图像、原始数据、工程约束和引用，生成可复核的异常清单
+  default_prompt: 使用 $paper-integrity-review 审查论文并列出证据和复核建议。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

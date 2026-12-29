@@ -1,0 +1,4 @@
+示例 p.1 式1 | P=U*I | P:W,U:V,I:A
+示例 p.1 式2 | f=1/(R*C) | f:Hz,R:ohm,C:F
+示例 p.2 式3 | E=m*v | E:J,m:kg,v:m/s
+示例 p.2 式4 | F=m*a | F:N,m:kg
